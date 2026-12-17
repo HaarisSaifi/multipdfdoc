@@ -15,7 +15,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://multipdfdoc.com"),
   title: {
-    default: "MultiPDF Doc — Free Private PDF Tools & Document Suite (Zero Upload)",
+    default: "MultiPDF Doc — Free In-Browser PDF & Document Suite",
     template: "%s | MultiPDF Doc",
   },
   description:
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     ? { other: { "google-adsense-account": process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID } }
     : {}),
   openGraph: {
-    title: "MultiPDF Doc — Free Private PDF Tools & Document Suite (Zero Upload)",
+    title: "MultiPDF Doc — Free In-Browser PDF & Document Suite",
     description:
       "Merge, compress, convert, and manage multi-PDF documents 100% locally in your browser. Zero server uploads, instant WebAssembly speed, and private document processing.",
     url: "https://multipdfdoc.com",
@@ -70,13 +70,13 @@ export const metadata: Metadata = {
         url: "https://multipdfdoc.com/og-image.png",
         width: 1200,
         height: 630,
-        alt: "MultiPDF Doc — Free Private PDF Tools & Document Suite (Zero Upload)",
+        alt: "MultiPDF Doc — Free In-Browser PDF & Document Suite",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MultiPDF Doc — Free Private PDF Tools & Document Suite (Zero Upload)",
+    title: "MultiPDF Doc — Free In-Browser PDF & Document Suite",
     description: "Merge, compress, convert, and manage multi-PDF documents 100% locally. Zero document uploads.",
     images: ["https://multipdfdoc.com/og-image.png"],
   },

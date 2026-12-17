@@ -1,7 +1,7 @@
-# Graph Report - adsense  (2026-11-13)
+# Graph Report - adsense  (2026-12-18)
 
 ## Corpus Check
-- 189 files · ~755,811 words
+- 189 files · ~756,212 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 210 file(s) not represented in the graph (top: .bcmap 168, (none) 10, .pfb 10)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ce22e165`
+- Built from commit: `b6c9c447`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

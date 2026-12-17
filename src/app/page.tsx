@@ -82,7 +82,41 @@ export default function HomePage() {
       <AdPlaceholder slot="homepage-top" format="horizontal" />
 
       <ToolDirectory />
-      <section className="bubble-card p-6 sm:p-8 space-y-4"><h2 className="font-display text-xl font-bold text-slate-900">Get the PDF workflow right</h2><p className="text-sm text-slate-600">Try public examples and check your output before working with an important document.</p><ul className="space-y-3 text-sm"><li><a className="text-violet-700 underline" href="/blog/pdf-page-numbers-skip-cover">Add PDF Page Numbers Starting on Page 3</a></li><li><a className="text-violet-700 underline" href="/blog/extract-text-mixed-scanned-pdf">Extract Text from Mixed Digital and Scanned PDFs</a></li><li><a className="text-violet-700 underline" href="/blog/pdf-compression-keep-text-selectable">Compress PDF While Keeping Text Selectable</a></li></ul><a href="/blog" className="inline-block text-sm font-semibold text-violet-700 underline">Browse all practical guides</a></section>
+      <section className="bubble-card p-6 sm:p-8 space-y-5">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <h2 className="font-display text-xl sm:text-2xl font-bold text-slate-900">Step-by-step document &amp; portal guides</h2>
+            <p className="text-sm text-slate-600 mt-1">Verify exact file limits, worked calculations, and safe test files before submitting any document.</p>
+          </div>
+          <a href="/blog" className="text-sm font-semibold text-violet-700 underline whitespace-nowrap">Browse all 8 practical guides →</a>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+          <a href="/blog/signature-photo-resize-100kb-50kb-exam-portals" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Resize Signature &amp; Photo to 100KB, 80KB or 50KB</span>
+            <span className="text-xs text-slate-600 block">Clear camera shadows and lock exam portal KB &amp; pixel rules.</span>
+          </a>
+          <a href="/blog/compress-pdf-200kb-uscis-passport-guide" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Compress PDF to 200KB or Portal Limits</span>
+            <span className="text-xs text-slate-600 block">USCIS, CEAC, and passport filing sizes without blurry seals.</span>
+          </a>
+          <a href="/blog/weighted-vs-unweighted-gpa-college-admissions" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Preliminary GPA vs. Cumulative &amp; Weighted GPA</span>
+            <span className="text-xs text-slate-600 block">Worked 6th/7th semester transcript example and free calculator.</span>
+          </a>
+          <a href="/blog/freelance-invoice-payment-terms-guide" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Freelance Invoice Terms &amp; 2026 1099-NEC Guide</span>
+            <span className="text-xs text-slate-600 block">Net 15/30 billing cycles, tax calculations, and free PDF invoices.</span>
+          </a>
+          <a href="/blog/pdf-page-numbers-skip-cover" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Add PDF Page Numbers Starting on Page 3</span>
+            <span className="text-xs text-slate-600 block">Skip title covers and tables of contents with Bates stamps.</span>
+          </a>
+          <a href="/blog/pdf-compression-keep-text-selectable" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Compress PDF While Keeping Text Selectable</span>
+            <span className="text-xs text-slate-600 block">Compare structural QPDF lossless optimization vs raster output.</span>
+          </a>
+        </div>
+      </section>
 
 
       {/* Comparison Matrix: MultiPDF Doc vs Cloud Converters */}

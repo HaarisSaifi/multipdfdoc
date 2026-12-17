@@ -4,14 +4,14 @@ import { supplements, toolSources } from "@/content/tool-supplements";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: { absolute: "Weighted, Unweighted & Preliminary GPA Calculator (AP, IB, Honors)" },
-  description: "Free GPA calculator: convert weighted to unweighted GPA with AP/IB (+1.0) and Honors (+0.5), or find your preliminary GPA from completed semesters only. No signup, runs locally.",
+  title: { absolute: "Preliminary, Weighted & Unweighted GPA Calculator (Free Tool)" },
+  description: "Calculate preliminary GPA (6th/7th semester completed courses) and convert weighted to unweighted GPA with AP/IB (+1.0) and Honors (+0.5). Runs locally with zero signup.",
   alternates: {
     canonical: "https://multipdfdoc.com/calc/gpa",
   },
   openGraph: {
-    title: "Weighted, Unweighted & Preliminary GPA Calculator (AP, IB, Honors)",
-    description: "Free GPA calculator: convert weighted to unweighted GPA with AP/IB (+1.0) and Honors (+0.5), or find your preliminary GPA from completed semesters only. No signup, runs locally.",
+    title: "Preliminary, Weighted & Unweighted GPA Calculator (Free Tool)",
+    description: "Calculate preliminary GPA (6th/7th semester completed courses) and convert weighted to unweighted GPA with AP/IB (+1.0) and Honors (+0.5). Runs locally with zero signup.",
     url: "https://multipdfdoc.com/calc/gpa",
   },
 };

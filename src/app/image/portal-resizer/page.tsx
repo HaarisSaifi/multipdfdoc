@@ -346,6 +346,19 @@ export default function PortalResizerPage() {
             onClick={() => {
               setMode("signature");
               setPresetId("px300x100");
+              setTargetKb(80);
+              setWhiten(true);
+              invalidate();
+            }}
+            className="px-3 py-1 rounded-full text-xs font-semibold bg-white border border-slate-200 hover:border-violet-300 hover:bg-violet-50/50 text-slate-700 transition shadow-sm"
+          >
+            ✍️ 80KB Signature
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setMode("signature");
+              setPresetId("px300x100");
               setTargetKb(50);
               setWhiten(true);
               invalidate();

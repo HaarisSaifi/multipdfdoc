@@ -579,6 +579,19 @@ export default function AuthorProfilePage() {
             </div>
             <span className="text-slate-400 group-hover:text-violet-600 font-bold">→</span>
           </Link>
+
+          <Link
+            href="/blog/signature-photo-resize-100kb-50kb-exam-portals"
+            className="p-3.5 rounded-xl border border-slate-200 hover:border-violet-300 hover:bg-violet-50/30 transition flex items-center justify-between group"
+          >
+            <div>
+              <p className="font-bold text-xs text-slate-900 group-hover:text-violet-700 transition">
+                Signature &amp; Photo Portal Sizing (100KB / 50KB)
+              </p>
+              <p className="text-[11px] text-slate-500">HTML5 Canvas threshold whitening &amp; binary-search JPEG caps</p>
+            </div>
+            <span className="text-slate-400 group-hover:text-violet-600 font-bold">→</span>
+          </Link>
         </div>
       </div>
 

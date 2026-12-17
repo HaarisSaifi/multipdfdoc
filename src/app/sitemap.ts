@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // 1. Homepage Launchpad
     {
       url: baseUrl,
-      lastModified: stableDate,
+      lastModified: new Date("2026-12-17T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 1.0,
     },
@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/invoice`,
-      lastModified: new Date("2026-11-12T00:00:00.000Z"),
+      lastModified: new Date("2026-12-17T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -93,7 +93,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
 
     { url: `${baseUrl}/pdf/college-application-binder`, lastModified: new Date("2026-11-05T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.85 },
-    { url: `${baseUrl}/image/portal-resizer`, lastModified: new Date("2026-11-12T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.85 },
+    { url: `${baseUrl}/image/portal-resizer`, lastModified: new Date("2026-12-17T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.85 },
 
     // 4. Academic & Long-Tail Calculators
     {
@@ -104,7 +104,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/calc/gpa`,
-      lastModified: stableDate,
+      lastModified: new Date("2026-12-17T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -118,25 +118,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // 5. Editorial Blog Hub & Guides
     {
       url: `${baseUrl}/blog`,
-      lastModified: stableDate,
+      lastModified: new Date("2026-12-17T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/blog/compress-pdf-200kb-uscis-passport-guide`,
-      lastModified: stableDate,
+      lastModified: new Date("2026-12-17T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.75,
     },
     {
       url: `${baseUrl}/blog/freelance-invoice-payment-terms-guide`,
-      lastModified: stableDate,
+      lastModified: new Date("2026-12-17T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.75,
     },
     {
       url: `${baseUrl}/blog/weighted-vs-unweighted-gpa-college-admissions`,
-      lastModified: new Date("2026-11-12T00:00:00.000Z"),
+      lastModified: new Date("2026-12-17T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.75,
     },
@@ -150,7 +150,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/blog/pdf-page-numbers-skip-cover`, lastModified: new Date("2026-10-11T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.75 },
     { url: `${baseUrl}/blog/extract-text-mixed-scanned-pdf`, lastModified: new Date("2026-10-11T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.75 },
     { url: `${baseUrl}/blog/pdf-compression-keep-text-selectable`, lastModified: new Date("2026-10-11T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.75 },
-    { url: `${baseUrl}/blog/signature-photo-resize-100kb-50kb-exam-portals`, lastModified: new Date("2026-11-13T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/blog/signature-photo-resize-100kb-50kb-exam-portals`, lastModified: new Date("2026-12-17T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.8 },
 
     // 6. E-E-A-T, Leadership & Author Entity
     {

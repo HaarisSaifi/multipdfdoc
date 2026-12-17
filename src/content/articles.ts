@@ -1,9 +1,10 @@
 import type { ArticleContent } from "@/components/seo/ArticleGuide";
 
 export const compressionArticle: ArticleContent = {
-  title: "USCIS & Passport PDF Compression Guide: How to Compress PDF to 200KB or Portal Limits",
+  title: "Compress PDF to 200KB or Portal Limits (USCIS & Passport Guide)",
   description: "Step-by-step guide to compress PDF files to 200KB or government portal size limits for USCIS, CEAC, and passport uploads while maintaining readable evidence.",
   published: "2026-09-18",
+  updated: "2026-12-17",
   tool: { href: "/pdf/compress", label: "Open the local PDF compressor" },
   sections: [
     { heading: "Start with your actual portal, not a search keyword", content: `A search for a 200KB PDF compressor does not establish that your government application requires a 200KB file. Different agencies, forms and attachment fields have different instructions. Keep the upload screen open and write down the permitted file types and maximum size before changing your evidence. If your document already meets those requirements and remains readable, compression may add risk without helping the application.
@@ -49,9 +50,10 @@ If adaptive processing cannot meet the target, do not describe the original as a
 };
 
 export const invoiceArticle: ArticleContent = {
-  title: "Freelance Invoice Payment Terms Guide: Net 30 Terms, Late Fees & 2026 1099-NEC Rules",
+  title: "Freelance Invoice Terms & 2026 1099-NEC Guide (Free PDF Maker)",
   description: "Master freelance invoice payment terms (Net 15, Net 30), late fee clauses, accurate subtotal tax calculations, and 2026 IRS 1099-NEC reporting guidelines.",
   published: "2026-09-16",
+  updated: "2026-12-17",
   tool: { href: "/invoice", label: "Open the free PDF invoice generator" },
   related: [
     { href: "/invoice", label: "Free PDF invoice generator: itemized lines, tax, discount and Net 30 due dates" },
@@ -102,10 +104,10 @@ Open every page of the output and inspect long descriptions and notes. Ensure th
 };
 
 export const gpaArticle: ArticleContent = {
-  title: "What Is a Preliminary GPA? (Do Colleges Care? + Free 6th/7th Semester Calculator)",
-  description: "What is a preliminary GPA? Discover how colleges use your 6th and 7th semester grades, whether conditional offers get rescinded, and calculate your exact GPA for free.",
+  title: "Preliminary GPA vs. Cumulative & Weighted GPA (Free Calculator)",
+  description: "Preliminary GPA meaning, cumulative vs. weighted GPA differences, and how colleges review 6th/7th semester transcripts. Try our free unweighted & weighted GPA calculator.",
   published: "2026-09-14",
-  updated: "2026-11-12",
+  updated: "2026-12-17",
   quickAnswer: {
     question: "What is a preliminary GPA?",
     answer: "A preliminary GPA is an interim cumulative grade point average calculated before high school graduation, usually after junior year (six semesters) or the first senior semester (seven semesters). Colleges use it for early action and regular admission decisions, later verifying it against your final graduation transcript.",
@@ -242,10 +244,10 @@ If you need a cloud-only capability, decide whether the document is appropriate 
 };
 
 export const signatureArticle: ArticleContent = {
-  title: "How to Resize Signature & Photo to Under 100KB or 50KB for Government Portals",
-  description: "Complete guide to resizing handwritten signatures and passport photos under 100KB, 50KB, or 20KB. Fix phone shadows, maintain aspect ratios, and pass portal upload validation.",
+  title: "Resize Signature & Photo to 100KB, 80KB or 50KB (Exam Portals)",
+  description: "Resize or increase signature and passport photos to exact 100KB, 80KB, 50KB, or 20KB portal ranges. Whiten paper shadows locally without blurring text or changing dimensions.",
   published: "2026-11-13",
-  updated: "2026-11-13",
+  updated: "2026-12-17",
   quickAnswer: {
     question: "How do I resize a signature to maximum 100KB or 50KB for online portals?",
     answer: "Photograph your signature on clean white paper in daylight, crop it to the portal's required pixel aspect ratio (such as 300×100 px or 3.5×1.5 cm), apply background whitening to eliminate camera shadows, and compress using an adaptive binary search JPEG loop to strictly meet the 100KB or 50KB cap without blurring ink lines.",

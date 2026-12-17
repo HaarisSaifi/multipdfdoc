@@ -4,14 +4,14 @@ import { supplements, toolSources } from "@/content/tool-supplements";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: { absolute: "Free PDF Invoice Generator with Calculations (No Watermark, Instant PDF)" },
-  description: "Create PDF invoices with calculations: auto sales tax, discounts, line-item totals, and Net 30 terms. 100% free with no watermark and instant vector download.",
+  title: { absolute: "Free PDF Invoice & Bill Maker with Calculations (No Watermark)" },
+  description: "Free online PDF invoice and bill maker with automatic tax, discount, and line-item calculations. Export clean vector PDFs locally with zero watermark or signup.",
   alternates: {
     canonical: "https://multipdfdoc.com/invoice",
   },
   openGraph: {
-    title: "Free PDF Invoice Generator with Calculations (No Watermark, Instant PDF)",
-    description: "Create PDF invoices with calculations: auto sales tax, discounts, line-item totals, and Net 30 terms. 100% free with no watermark and instant vector download.",
+    title: "Free PDF Invoice & Bill Maker with Calculations (No Watermark)",
+    description: "Free online PDF invoice and bill maker with automatic tax, discount, and line-item calculations. Export clean vector PDFs locally with zero watermark or signup.",
     url: "https://multipdfdoc.com/invoice",
   },
 };

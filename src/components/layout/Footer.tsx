@@ -130,6 +130,26 @@ export function Footer() {
                   Zero-Knowledge PDF Privacy
                 </a>
               </li>
+              <li>
+                <a href="/blog/signature-photo-resize-100kb-50kb-exam-portals" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Resize Signature &amp; Photo (100KB / 50KB)
+                </a>
+              </li>
+              <li>
+                <a href="/blog/pdf-page-numbers-skip-cover" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Skip Cover PDF Page Numbers
+                </a>
+              </li>
+              <li>
+                <a href="/blog/pdf-compression-keep-text-selectable" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Compress PDF Keep Selectable Text
+                </a>
+              </li>
+              <li>
+                <a href="/blog/extract-text-mixed-scanned-pdf" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Extract Text from Mixed PDFs
+                </a>
+              </li>
             </ul>
           </div>
 

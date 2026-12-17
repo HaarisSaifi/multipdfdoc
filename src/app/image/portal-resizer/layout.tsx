@@ -3,8 +3,8 @@ import { ValueWrapper } from "@/components/seo/ValueWrapper";
 import { toolSources } from "@/content/tool-supplements";
 import type { Metadata } from "next";
 
-const title = "Signature & Photo Resizer (Max 100KB, 50KB, 20KB) — Free Exam & Portal Tool";
-const description = "Resize and compress signature and photo to maximum 100KB, 50KB, or 20KB for government, exam, and passport portals. 100% private in-browser canvas crop with background whitening.";
+const title = "Photo & Signature Resizer & Validator (20KB, 50KB, 80KB, 100KB)";
+const description = "Resize, validate, or adjust photos and handwritten signatures to exact pixel sizes and 20KB–100KB caps for GATE, exam, visa, and job portals locally in your browser.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -66,6 +66,7 @@ The output contains no camera metadata, because canvas re-encoding drops EXIF da
       ["300 × 100 px signature", "300 × 100 px", "Generic 3 : 1 signature field"],
     ]}
     faqs={[
+      { question: "How do I resize or increase a signature size to 80 KB or within a portal min/max range?", answer: "Switch to Signature mode, enter the pixel dimensions from your exam instructions (or select 300×100 px / 3.5×1.5 cm), set Target Max KB to 80 or 100, and optionally set Min KB (such as 50 or 60). The resizer selects the highest JPEG quality within your cap and reports exact output bytes and pixels so you can validate both bounds before uploading." },
       { question: "How do I make my signature file size maximum 100KB or 50KB for application portals?", answer: "Select Signature mode, choose 3.5×1.5 cm or 300×100 px, enable 'Whiten paper background' to clear shadows, set the maximum size limit to 100KB or 50KB, and click 'Resize & Compress'. The browser uses an adaptive binary search compression loop to guarantee your signature is strictly under the required kilobyte cap without blurring the ink." },
       { question: "How do I reduce a photo to under 50 KB without changing its size in pixels?", answer: "Choose the required dimensions, set the maximum to 50 KB and use JPEG. The tool keeps the pixel dimensions fixed and lowers only the JPEG quality, choosing the highest quality that fits under 50 KB." },
       { question: "What size is a 3.5 cm × 4.5 cm photo in pixels?", answer: "At 300 DPI it is about 413 × 531 pixels, which is the preset used here. At 200 DPI it is about 276 × 354 pixels. Use the pixel values printed in your official instructions when they are given; you can enter them with Custom px." },

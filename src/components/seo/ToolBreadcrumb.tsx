@@ -20,7 +20,10 @@ const guides: Record<string, { href: string; label: string }[]> = {
   "/calc/final-grade": [{ href: "/blog/weighted-vs-unweighted-gpa-college-admissions", label: "Understand grading scales and admissions thresholds" }],
   "/calc/words-to-pages": [{ href: "/blog/freelance-invoice-payment-terms-guide", label: "Estimating document length for project billing" }],
   "/pdf/college-application-binder": [{ href: "/blog/weighted-vs-unweighted-gpa-college-admissions", label: "Understand preliminary and cumulative GPA on transcripts" }],
-  "/image/portal-resizer": [{ href: "/blog/compress-pdf-200kb-uscis-passport-guide", label: "Check government portal upload limits" }]
+  "/image/portal-resizer": [
+    { href: "/blog/signature-photo-resize-100kb-50kb-exam-portals", label: "Resize signature & photo to 100KB, 80KB or 50KB" },
+    { href: "/blog/compress-pdf-200kb-uscis-passport-guide", label: "Check government portal upload limits" }
+  ]
 };
 
 /** Internal linking mesh: every tool links to the next likely step in a real workflow. */

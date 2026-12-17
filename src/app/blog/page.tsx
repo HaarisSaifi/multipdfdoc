@@ -58,7 +58,7 @@ export default function BlogIndexPage() {
 },
     {
       slug: "compress-pdf-200kb-uscis-passport-guide",
-      title: "Compress a PDF for Government Portals: When a 200KB Target Makes Sense",
+      title: "Compress PDF to 200KB or Portal Limits (USCIS & Passport Guide)",
       description:
         "Check actual portal limits, choose a realistic target, and verify readable evidence before submission.",
       category: "Immigration & Legal",
@@ -71,7 +71,7 @@ export default function BlogIndexPage() {
     },
     {
       slug: "freelance-invoice-payment-terms-guide",
-      title: "Freelance Invoices: Clear Payment Terms, Accurate Totals and Better Records",
+      title: "Freelance Invoice Terms & 2026 1099-NEC Guide (Free PDF Maker)",
       description:
         "Learn how US and international freelancers structure Net 15/30 payment terms, handle IRS Form 1099 thresholds, and keep a clear billing record.",
       category: "Business & Finance",
@@ -84,7 +84,7 @@ export default function BlogIndexPage() {
     },
     {
       slug: "weighted-vs-unweighted-gpa-college-admissions",
-      title: "What Is a Preliminary GPA? (Do Colleges Care? + Free Calculator)",
+      title: "Preliminary GPA vs. Cumulative & Weighted GPA (Free Calculator)",
       description:
         "Discover how colleges use your 6th and 7th semester GPAs, whether conditional offers get rescinded, and calculate your exact GPA for free.",
       category: "Academics",
@@ -110,7 +110,7 @@ export default function BlogIndexPage() {
     },
     {
       slug: "signature-photo-resize-100kb-50kb-exam-portals",
-      title: "How to Resize Signature & Photo to Under 100KB or 50KB for Government Portals",
+      title: "Resize Signature & Photo to 100KB, 80KB or 50KB (Exam Portals)",
       description:
         "Complete procedural guide to resizing handwritten signatures and passport photos under 100KB, 50KB, or 20KB without quality loss or portal upload rejections.",
       category: "Immigration & Legal",
