@@ -16,6 +16,7 @@ import {
   RefreshCw,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 export default function SplitPDFPage() {
   const [file, setFile] = useState<File | null>(null);
@@ -274,6 +275,7 @@ export default function SplitPDFPage() {
                 <Download className="w-5 h-5" />
                 Download Extracted PDF
               </a>
+              <NextSteps from="/pdf/split" />
             </div>
           </div>
         )}

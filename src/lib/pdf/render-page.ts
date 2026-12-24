@@ -34,3 +34,15 @@ export const canvasBytes = (canvas: HTMLCanvasElement, type: string, quality?: n
     if (blob) resolve(new Uint8Array(await blob.arrayBuffer()));
     else reject(new Error("Your browser could not encode this page. Try a smaller document."));
   }, type, quality));
+
+export const MAX_IMAGE_PAGES = 50;
+
+/** Render every page in turn, freeing each canvas before the next so long files do not exhaust memory. */
+export async function forEachPage(pdf: any, dpi: number, visit: (canvas: HTMLCanvasElement, width: number, height: number, page: number) => Promise<void> | void) {
+  if (pdf.numPages > MAX_IMAGE_PAGES) throw new Error(`This PDF has ${pdf.numPages} pages; the limit is ${MAX_IMAGE_PAGES} at a time. Split it into smaller parts first.`);
+  for (let number = 1; number <= pdf.numPages; number++) {
+    const { canvas, width, height } = await renderPdfPage(pdf, number, (w, h) => Math.min(dpi / 72, Math.sqrt(16e6 / (w * h))));
+    await visit(canvas, width, height, number);
+    canvas.width = canvas.height = 0;
+  }
+}

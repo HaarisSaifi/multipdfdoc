@@ -19,6 +19,7 @@ import {
   RefreshCw,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 interface PDFFileItem {
   id: string;
@@ -350,6 +351,7 @@ export default function MergePDFPage() {
                 <Download className="w-5 h-5" />
                 Download Merged Document
               </a>
+              <NextSteps from="/pdf/merge" />
             </div>
           </div>
         )}

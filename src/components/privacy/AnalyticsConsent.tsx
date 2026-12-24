@@ -35,7 +35,8 @@ export function AnalyticsConsent({ measurementId }: { measurementId?: string }) 
     if (!validId || choice !== "allowed") return;
     const target = window as AnalyticsWindow;
     target.dataLayer ||= [];
-    target.gtag ||= (...args: unknown[]) => { target.dataLayer!.push(args); };
+    // Google reads the arguments object itself; a plain array is silently ignored.
+    target.gtag ||= function () { target.dataLayer!.push(arguments); };
     const flags = window as unknown as Record<string, unknown>;
     flags["ga-disable-" + validId] = false;
     // Only route-level visits: no queries, fragments, file names or tool inputs.

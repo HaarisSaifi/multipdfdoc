@@ -88,9 +88,21 @@ export default function HomePage() {
             <h2 className="font-display text-xl sm:text-2xl font-bold text-slate-900">Step-by-step document &amp; portal guides</h2>
             <p className="text-sm text-slate-600 mt-1">Verify exact file limits, worked calculations, and safe test files before submitting any document.</p>
           </div>
-          <a href="/blog" className="text-sm font-semibold text-violet-700 underline whitespace-nowrap">Browse all 15 practical guides →</a>
+          <a href="/blog" className="text-sm font-semibold text-violet-700 underline whitespace-nowrap">Browse all 31 practical guides →</a>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+          <a href="/blog/watermark-aadhaar-passport-for-kyc-only" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">How to Watermark Aadhaar or Passport Copies “FOR KYC ONLY”</span>
+            <span className="text-xs text-slate-600 block">What to write on an ID copy, where to put it and when to use masked Aadhaar instead.</span>
+          </a>
+          <a href="/blog/ds-160-us-visa-photo-600x600-240kb" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">DS-160 Photo Size: 600×600 Pixels, Under 240 KB, No Glasses</span>
+            <span className="text-xs text-slate-600 block">Pixels, head size, background and file limit for a US visa photo upload.</span>
+          </a>
+          <a href="/blog/quarterly-estimated-tax-checklist-1099-2027" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">2027 Quarterly Tax Due Dates: 1099 Freelancer Checklist</span>
+            <span className="text-xs text-slate-600 block">All four due dates, the penalty safe harbor and a checklist for each payment.</span>
+          </a>
           <a href="/blog/redact-pdf-black-box-not-enough" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
             <span className="font-bold text-slate-900 block">Redact a PDF So Text Can’t Be Copied Back</span>
             <span className="text-xs text-slate-600 block">Test a black box in ten seconds, then remove the words for good.</span>
@@ -121,7 +133,7 @@ export default function HomePage() {
           </a>
           <a href="/blog/pdf-page-numbers-skip-cover" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
             <span className="font-bold text-slate-900 block">Add PDF Page Numbers Starting on Page 3</span>
-            <span className="text-xs text-slate-600 block">Skip title covers and tables of contents with Bates stamps.</span>
+            <span className="text-xs text-slate-600 block">Skip title covers and tables of contents with custom start page numbers.</span>
           </a>
           <a href="/blog/pdf-compression-keep-text-selectable" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
             <span className="font-bold text-slate-900 block">Compress PDF While Keeping Text Selectable</span>

@@ -1,6 +1,18 @@
-# Current checkpoint: December 24, 2026 (3 New Tools, 15 Guides, Crawlable Static HTML)
+# Current checkpoint: December 24, 2026, second release (23 Tools, 31 Guides, Analytics Consent)
 
-- **Status:** Code, tests and build verified in the cloud workspace. **Not deployed yet**; `graphify update .` and the GitHub push still have to be run on this PC (its Linux shell is unavailable while virtualization is off).
+- **Status:** Verified in the cloud workspace and packaged. **Not deployed yet.** The previous release (`6d58f13`: 20 tools, 15 guides) is live. Deploy, `graphify update .` and the GitHub push have to be run on this PC.
+- **Analytics consent resolved:** Google Analytics loads only after "Allow analytics" (`AnalyticsConsent.tsx`, rendered in `Footer.tsx`), as `/privacy-policy` says. The unconditional script in `layout.tsx` is gone. Expect lower visitor numbers in Google Analytics; Search Console is not affected.
+- **New tools:** `/pdf/flatten` (`lib/pdf/metadata.ts`), `/pdf/watermark` (`lib/watermark.ts`), `/pdf/grayscale` (`lib/pdf/scan-pdf.ts`). No new dependency. A bulk image checker was skipped because it overlaps `/image/portal-resizer`.
+- **Guides:** 16 new in `src/content/document-guides.ts`. Figures that go stale: IRS mileage rates and 2027 tax dates, NVC 4 MB rule, DS-160 photo rules.
+- **"What's next?" cards:** `components/seo/NextSteps.tsx`, shown after a result on every file and document tool.
+- **SaaSHub badge** is now a local text link, because the remote image was an external request on every page.
+- **GA stub rule:** `gtag` must push `arguments`, not an array; Google ignores arrays.
+
+---
+
+# Previous checkpoint: December 24, 2026 (3 New Tools, 15 Guides, Crawlable Static HTML)
+
+- **Status:** Code, tests and build verified in the cloud workspace. Deployed later as `6d58f13`; `graphify update .` and the GitHub push still have to be run on this PC (its Linux shell is unavailable while virtualization is off).
 - **Root-cause fix, crawlable HTML:** `src/app/loading.tsx` wrapped every page in Suspense, so the exported `<main>` contained only "Loading Document Tool..." and the real content sat in a hidden `<div>` until JavaScript ran. **Delete `src/app/loading.tsx` on this PC before the next build** (the cloud session could not delete files here; the packaged ZIP was built without it) and never add one back. `npm run package:hostinger` now stops if the audit finds this problem.
 - **New tools (20 total):** `/pdf/sign`, `/pdf/redact`, `/calc/freelance-tax`. Shared code: `PageStage.tsx`, `PdfDropzone.tsx`, `lib/pdf/stamp-images.ts`, `lib/pdf/redact.ts`, `lib/pdf/render-page.ts`, `lib/freelance-tax.ts`. No new dependency.
 - **Redaction rule:** pages with links, comments or form fields are always flattened, because copying them can carry a redacted page's text into the output (covered by a regression test).
@@ -8,7 +20,7 @@
 - **Guides:** 7 new in `src/content/task-guides.ts` (15 total). All 15 have a 40-50 word quick answer, a comparison table, a 52-64 character title and a 140-155 character description.
 - **New check:** `npm run audit:seo` after a build (titles, descriptions, canonicals, H1, JSON-LD, broken links, inbound links, content inside `<main>`). 43 pages, 0 problems.
 - **Structured data reality:** Google stopped showing FAQ rich results on May 7, 2026, and HowTo rich results earlier. The markup is harmless but will not add anything to the search listing.
-- **Open decision, analytics consent:** `layout.tsx` loads Google Analytics for every visitor, but the privacy policy says it loads only after "Allow analytics". `AnalyticsConsent.tsx` exists and is not used. Either connect it or correct the policy before applying to AdSense.
+- **Analytics consent (resolved in the second release):** `layout.tsx` loads Google Analytics for every visitor, but the privacy policy says it loads only after "Allow analytics". `AnalyticsConsent.tsx` exists and is not used. Either connect it or correct the policy before applying to AdSense.
 - **Known older issues:** colour contrast on `/about` and the application binder; `npm run test:browser` still fails its analytics-consent workflow for the reason above.
 
 ---

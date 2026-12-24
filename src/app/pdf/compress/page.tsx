@@ -20,6 +20,7 @@ import {
 import { getPdfToolkit } from "@/lib/pdf/qpdf-toolkit";
 import { getPdfJs, getSafePdfDocumentParams } from "@/lib/pdf/pdfjs-loader";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 export default function CompressPDFPage() {
   const [file, setFile] = useState<File | null>(null);
@@ -510,6 +511,7 @@ export default function CompressPDFPage() {
                 Download Compressed PDF
               </a>
             </div>
+            <NextSteps from="/pdf/compress" />
           </div>
         )}
       </div>

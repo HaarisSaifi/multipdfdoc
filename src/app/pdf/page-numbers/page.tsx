@@ -18,6 +18,7 @@ import {
   Settings,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 
 export default function PageNumbersPage() {
@@ -406,6 +407,7 @@ export default function PageNumbersPage() {
 
 
               {downloadUrl && (
+                <>
                 <a
                   href={downloadUrl}
                   download={outputFileName}
@@ -414,6 +416,8 @@ export default function PageNumbersPage() {
                   <Download className="w-4 h-4" />
                   <span>Download Numbered PDF</span>
                 </a>
+                <NextSteps from="/pdf/page-numbers" />
+                </>
               )}
             </div>
 

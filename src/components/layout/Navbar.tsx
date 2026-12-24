@@ -89,10 +89,13 @@ export function Navbar() {
   ];
 
   const searchable = [
-    { title: "Compliance & Technical Guides", desc: "PDF compression and portal limits, freelance invoice rules, and GPA admissions guides", href: "/blog", badge: "BLOG" },
+    { title: "Compliance & Technical Guides", desc: "KYC watermarks, visa photos, upload limits, invoices, tax dates and GPA", href: "/blog", badge: "BLOG" },
     { title: "PDF & Image to Text OCR", desc: "Copy PDF text and recognize printed English scans locally", href: "/pdf/to-text", badge: "LOCAL OCR" },
     { title: "Sign PDF Without Uploading", desc: "Draw, type or upload a signature and add the date", href: "/pdf/sign", badge: "NEW" },
     { title: "Redact PDF Permanently", desc: "Black out SSN, Aadhaar, bank details and hidden text", href: "/pdf/redact", badge: "NEW" },
+    { title: "Flatten PDF & Remove Metadata", desc: "Lock form fields and strip author, dates, EXIF and GPS data", href: "/pdf/flatten", badge: "NEW" },
+    { title: "Add Watermark to PDF or ID Copy", desc: "FOR KYC ONLY, CONFIDENTIAL, DRAFT or your own text", href: "/pdf/watermark", badge: "NEW" },
+    { title: "PDF to Grayscale or Black and White", desc: "1-bit 300 DPI scans for court filing and printing", href: "/pdf/grayscale", badge: "NEW" },
     { title: "Freelance Rate & 1099 Tax Calculator", desc: "Self-employment tax, quarterly payments and hourly rate", href: "/calc/freelance-tax", badge: "2027" },
     { title: "Merge PDF Files", desc: "Combine multiple PDFs into one document locally", href: "/pdf/merge", badge: "POPULAR" },
     { title: "Split PDF Pages", desc: "Extract specific page spans or single chapters", href: "/pdf/split", badge: "FAST" },
@@ -106,7 +109,7 @@ export function Navbar() {
     { title: "Rotate & Organize PDF", desc: "Rotate pages 90°/180° and reorder sequences", href: "/pdf/organize", badge: "VISUAL" },
     { title: "Protect PDF (Password Lock)", desc: "Client-side AES encryption for confidential documents", href: "/pdf/protect", badge: "AES" },
     { title: "Unlock PDF Password", desc: "Locally remove passwords from secured PDFs", href: "/pdf/unlock", badge: "DECRYPT" },
-    { title: "Add Page Numbers to PDF", desc: "Stamp custom Bates header/footer pagination", href: "/pdf/page-numbers", badge: "PAGINATE" },
+    { title: "Add Page Numbers to PDF", desc: "Add header/footer pagination and skip cover pages", href: "/pdf/page-numbers", badge: "PAGINATE" },
     { title: "Final Exam Grade Target Calculator", desc: "Panic vs Chill simulator for required final exam score", href: "/calc/final-grade", badge: "STUDENT" },
     { title: "Weighted, Unweighted & Preliminary GPA Calculator", desc: "Convert AP/IB credits or calculate GPA from completed semesters", href: "/calc/gpa", badge: "COLLEGE" },
     { title: "Words to Pages & Speech Timer", desc: "Estimated page count and speech duration", href: "/calc/words-to-pages", badge: "PAGES" },

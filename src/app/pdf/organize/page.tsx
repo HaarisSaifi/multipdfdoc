@@ -18,6 +18,7 @@ import {
   RefreshCw,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 interface PageItem {
   pageIndex: number;
@@ -351,6 +352,7 @@ export default function OrganizePDFPage() {
                 <Download className="w-5 h-5" />
                 Download Restructured PDF
               </a>
+              <NextSteps from="/pdf/organize" />
             </div>
           </div>
         )}

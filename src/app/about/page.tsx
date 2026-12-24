@@ -167,7 +167,7 @@ export default function AboutPage() {
                 href="https://sourceforge.net/projects/multipdfdoc/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-orange-600 text-white text-xs font-semibold hover:bg-orange-700 transition shadow-sm"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-orange-700 text-white text-xs font-semibold hover:bg-orange-800 transition shadow-sm"
               >
                 <span>SourceForge</span>
               </a>
@@ -182,7 +182,7 @@ export default function AboutPage() {
                 href="https://www.openhub.net/p/multipdfdoc"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-600 text-white text-xs font-semibold hover:bg-sky-700 transition shadow-sm"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-700 text-white text-xs font-semibold hover:bg-sky-800 transition shadow-sm"
               >
                 <span>Open Hub</span>
               </a>
@@ -194,21 +194,13 @@ export default function AboutPage() {
                 <p className="text-[11px] text-slate-500">Approved Listing on SaaSHub</p>
               </div>
               <a
-                href="https://www.saashub.com/multipdf-doc?utm_source=badge&utm_campaign=badge&utm_content=multipdf-doc&badge_variant=color&badge_kind=approved"
+                href="https://www.saashub.com/multipdf-doc"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block hover:opacity-90 transition shrink-0"
-                title="MultiPDFDoc Approved on SaaSHub"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-slate-700 font-semibold hover:border-violet-300 hover:text-violet-700 transition-colors whitespace-nowrap shrink-0"
               >
-                <img
-                  src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1"
-                  alt="MultiPDFDoc badge"
-                  width={130}
-                  height={35}
-                  style={{ maxWidth: "130px" }}
-                  className="h-auto"
-                  loading="lazy"
-                />
+                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                Listed on SaaSHub
               </a>
             </div>
           </div>

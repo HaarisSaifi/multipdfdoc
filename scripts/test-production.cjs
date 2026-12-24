@@ -124,5 +124,41 @@ async function test(name, fn) { await fn(); checks++; console.log(`PASS ${name}`
     const need = { year: 2027, status: "head", expenses: 6000, wages: 20000, statePercent: 5, qbi: true };
     near(estimateFreelanceTax({ ...need, income: incomeForTakeHome(60000, need) }).takeHome, 60000);
   });
+  await test("flatten and metadata removal leave no fields, comments, author, EXIF, attachments or scripts", async () => {
+    const { cleanPdf, countEditable, findMetadata, stripJpegMetadata } = require("../src/lib/pdf/metadata.ts");
+    const { PDFName, PDFString, PDFRawStream, decodePDFRawStream } = require("pdf-lib");
+    const { createPdfToolkit } = await import("pdfstudio");
+    const base = Buffer.from("/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAUAB4DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD5/ooooAKKKKACiiigAooooA//2Q==", "base64");
+    const exif = Buffer.concat([Buffer.from([0xff, 0xe1, 0, 16]), Buffer.from("Exif\0\0SECRETGP")]);
+    const photo = Uint8Array.from(Buffer.concat([base.subarray(0, 2), exif, base.subarray(2)]));
+    assert.deepEqual(Buffer.from(stripJpegMetadata(photo)), base); assert.equal(stripJpegMetadata(Uint8Array.from([1, 2, 3])).length, 3);
+    const source = await PDFDocument.create(), page = source.addPage([400, 300]);
+    page.drawText("BODYTEXT", { x: 20, y: 250 }); page.drawImage(await source.embedJpg(photo), { x: 300, y: 200, width: 30, height: 20 });
+    source.setAuthor("SECRETAUTHOR"); await source.attach(Buffer.from("SECRETFILE"), "SECRETNAME.txt", { mimeType: "text/plain" }); source.addJavaScript("x", "SECRETSCRIPT");
+    source.catalog.set(PDFName.of("Metadata"), source.context.register(source.context.stream("SECRETXMP", { Type: "Metadata", Subtype: "XML" })));
+    const field = source.getForm().createTextField("name"); field.setText("ANSWERTEXT"); field.addToPage(page, { x: 20, y: 150, width: 200, height: 24 });
+    page.node.addAnnot(source.context.register(source.context.obj({ Type: "Annot", Subtype: "Text", Rect: [5, 5, 25, 25], T: PDFString.of("SECRETCOMMENTER"), Contents: PDFString.of("SECRETNOTE") })));
+    page.node.addAnnot(source.context.register(source.context.obj({ Type: "Annot", Subtype: "Link", Rect: [5, 50, 25, 70], A: { S: "URI", URI: PDFString.of("https://example.com/") } })));
+    const bytes = await source.save(), before = await PDFDocument.load(bytes, { updateMetadata: false });
+    assert.deepEqual(await countEditable(before), { fields: 1, comments: 1 });
+    const labels = (await findMetadata(before)).map((f) => f.label).join("|"); for (const label of ["Author", "XMP", "EXIF", "Attached", "Scripts", "Comments"]) assert.ok(labels.includes(label), label);
+    const contents = (doc) => doc.context.enumerateIndirectObjects().map(([, o]) => o instanceof PDFRawStream ? o.dict.toString() + Buffer.from(String(o.dict.get(PDFName.of("Filter"))).includes("DCT") ? o.contents : decodePDFRawStream(o).decode()).toString("latin1") : o.toString()).join("\n");
+    const toolkit = await createPdfToolkit(), both = await cleanPdf(bytes, toolkit, { flatten: true, strip: true }), after = await PDFDocument.load(both, { updateMetadata: false });
+    assert.ok(!/SECRET/.test(contents(after) + Buffer.from(both).toString("latin1")), "hidden data survived"); assert.ok(contents(after).includes("https://example.com/"));
+    const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs"), shown = await pdfjs.getDocument({ data: both.slice(), isEvalSupported: false, standardFontDataUrl: path.resolve("node_modules/pdfjs-dist/standard_fonts") + path.sep }).promise;
+    const text = (await (await shown.getPage(1)).getTextContent()).items.map((i) => i.str).join(" "); await shown.destroy(); assert.ok(text.includes("BODYTEXT") && text.includes("ANSWERTEXT"), text);
+    // Each option works alone.
+    const onlyStrip = await PDFDocument.load(await cleanPdf(bytes, toolkit, { flatten: false, strip: true }), { updateMetadata: false }); assert.equal((await countEditable(onlyStrip)).fields, 1); assert.equal(onlyStrip.getForm().getTextField("name").getText(), "ANSWERTEXT");
+    const onlyFlat = await PDFDocument.load(await cleanPdf(bytes, toolkit, { flatten: true, strip: false }), { updateMetadata: false }); assert.equal(onlyFlat.getAuthor(), "SECRETAUTHOR");
+  });
+  await test("black and white pages are true one-bit images with padded rows", async () => {
+    const { toBits, toGray, buildScanPdf } = require("../src/lib/pdf/scan-pdf.ts");
+    // Ten pixels wide forces a padded second byte: nine white, one black, then the reverse.
+    const pixels = new Uint8ClampedArray(10 * 2 * 4).fill(255); for (let x = 0; x < 10; x++) if (x === 9) pixels.set([0, 0, 0], x * 4); for (let x = 0; x < 9; x++) pixels.set([10, 10, 10], (10 + x) * 4);
+    const bits = toBits(pixels, 10, 2, 128); assert.deepEqual([...bits], [0xff, 0x80, 0x00, 0x40]);
+    const red = new Uint8ClampedArray([255, 0, 0, 255]); toGray(red); assert.deepEqual([...red], [76, 76, 76, 255]);
+    const pdf = await PDFDocument.load(await buildScanPdf([{ width: 100, height: 20, bits, columns: 10, rows: 2 }]));
+    const image = pdf.context.enumerateIndirectObjects().map(([, o]) => o.dict?.toString() || "").find((d) => d.includes("/Image")); assert.match(image, /BitsPerComponent 1/); assert.match(image, /DeviceGray/); assert.equal(pdf.getPage(0).getWidth(), 100);
+  });
   console.log(`${checks} production regression groups passed.`);
 })().catch(error => { console.error(error); process.exitCode = 1; });

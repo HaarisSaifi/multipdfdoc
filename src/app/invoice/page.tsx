@@ -22,6 +22,7 @@ import {
   RotateCcw,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 interface LineItem {
   id: string;
@@ -584,6 +585,7 @@ export default function InvoiceGeneratorPage() {
               </button>
 
               {downloadUrl && (
+                <>
                 <a
                   href={downloadUrl}
                   download={`invoice_${invoiceNumber}.pdf`}
@@ -592,6 +594,8 @@ export default function InvoiceGeneratorPage() {
                   <Download className="w-4 h-4" />
                   <span>Download Invoice (No Watermark)</span>
                 </a>
+                <NextSteps from="/invoice" />
+                </>
               )}
             </div>
 

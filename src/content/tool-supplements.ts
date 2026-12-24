@@ -12,6 +12,21 @@ export const toolSources: Record<string, SourceCitation[]> = {
     { title: "Announcement 2026-20, electronic signatures on Form W-9", publisher: "IRS", url: "https://www.irs.gov/pub/irs-drop/a-26-20.pdf" },
     pdf,
   ],
+  "pdf/flatten": [
+    { title: "Editing metadata in court documents", publisher: "U.S. Bankruptcy Court, Southern District of Georgia", url: "https://www.gasb.uscourts.gov/sites/gasb/files/OCP-159%20-%20editing%20metadata%20in%20court%20docs.pdf" },
+    { title: "Hidden personal information in documents", publisher: "Information Commissioner’s Office (UK)", url: "https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/disclosing-documents-to-the-public-securely/avoid-an-accidental-breach-when-personal-information-is-hidden-in-documents" },
+    qpdf,
+  ],
+  "pdf/watermark": [
+    { title: "What is masked Aadhaar?", publisher: "UIDAI", url: "https://www.uidai.gov.in/283-faqs/aadhaar-online-services/e-aadhaar/1887-what-is-masked-aadhaar.html" },
+    { title: "CanvasRenderingContext2D.fillText()", publisher: "Mozilla MDN", url: "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fillText" },
+    pdf,
+  ],
+  "pdf/grayscale": [
+    { title: "Scanning guidelines", publisher: "U.S. Bankruptcy Court, Northern District of Texas", url: "https://www.txnb.uscourts.gov/content/scanning-guidelines" },
+    { title: "Step 8: Scan collected documents (color required)", publisher: "U.S. Department of State", url: "https://travel.state.gov/content/travel/en/us-visas/immigrate/the-immigrant-visa-process/step-8-scan-collected-documents.html" },
+    pdfjs,
+  ],
   "pdf/redact": [
     { title: "Proper redaction techniques", publisher: "U.S. District Court, Northern District of Alabama", url: "https://www.alnd.uscourts.gov/proper-redaction-techniques" },
     { title: "Rule 5.2, Privacy protection for filings made with the court", publisher: "Cornell Legal Information Institute", url: "https://www.law.cornell.edu/rules/frcp/rule_5.2" },

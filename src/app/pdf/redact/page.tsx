@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { AlertCircle, Download, EyeOff, FileText, Plus, RefreshCw, ShieldCheck } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 import { PageStage } from "@/components/pdf/PageStage";
 import { PdfDropzone } from "@/components/pdf/PdfDropzone";
 import { useDownloadUrl } from "@/lib/use-download-url";
@@ -127,6 +128,7 @@ export default function RedactPdfPage() {
                   <p className="text-sm font-bold text-slate-900">Your redacted PDF is ready</p>
                   <p className="text-xs text-slate-700 leading-relaxed">{result} Look through every page before you share it: the tool removes what you marked, and cannot know what you missed.</p>
                   <a href={downloadUrl} download={`redacted_${file.name}`} className="w-full py-3 text-sm btn-bubble btn-bubble-emerald gap-2"><Download className="w-4 h-4" />Download redacted PDF</a>
+              <NextSteps from="/pdf/redact" />
                 </div>
               )}
             </div>

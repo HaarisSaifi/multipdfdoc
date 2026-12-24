@@ -16,6 +16,7 @@ import {
   AlertCircle,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 export default function ProtectPdfPage() {
   const [file, setFile] = useState<File | null>(null);
@@ -270,6 +271,7 @@ export default function ProtectPdfPage() {
               </button>
 
               {downloadUrl && (
+                <>
                 <a
                   href={downloadUrl}
                   download={outputFileName}
@@ -278,6 +280,8 @@ export default function ProtectPdfPage() {
                   <Download className="w-4 h-4" />
                   <span>Download Protected PDF</span>
                 </a>
+                <NextSteps from="/pdf/protect" />
+                </>
               )}
             </div>
 

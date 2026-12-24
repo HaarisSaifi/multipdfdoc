@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { getPdfJs, getSafePdfDocumentParams } from "@/lib/pdf/pdfjs-loader";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 interface RenderedPage {
   pageNum: number;
@@ -460,6 +461,7 @@ export default function PDFToImagePage() {
                 </div>
               ))}
             </div>
+            <NextSteps from="/pdf/to-image" />
           </div>
         )}
       </div>

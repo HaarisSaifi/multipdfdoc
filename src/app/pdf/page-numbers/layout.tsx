@@ -23,7 +23,7 @@ export default function PageNumbersLayout({ children }: { children: React.ReactN
         subtitle="How to place readable page counters and compare their format with a recipient’s instructions."
         sections={[
           {
-            heading: "1. Bates Numbering & Court Dossier Requirements",
+            heading: "1. Standard Page Counters vs. Legal Bates Systems",
             content: `Consistent identifiers can help readers refer to a document, but legal production requirements vary by matter and recipient. This tool supplies simple numeric counters; it does not implement every Bates-numbering convention, prefix, fixed-width identifier or discovery-production record. Ask the responsible professional for the required format before relying on a counter for a legal filing.
 
 The local pagination tool adds visual numbers without uploading the selected PDF. A number identifies a page; it does not authenticate evidence, validate signatures or certify that a filing meets a court rule. Retain the unmodified source separately.`

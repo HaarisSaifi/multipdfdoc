@@ -22,6 +22,7 @@ import {
   Lock,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 type Kind = "pdf" | "image";
 const SECTION_LABELS = ["Resume / Activities", "Essay or Writing Sample", "Transcript Copy", "Recommendation Copy", "Certificate / Award", "Portfolio", "Other"] as const;
@@ -314,7 +315,6 @@ export default function ApplicationBinderPage() {
           onDrop={(e) => { e.preventDefault(); setDragActive(false); if (dragIndex === null) handleFiles(e.dataTransfer.files); }}
           role="button"
           tabIndex={0}
-          aria-label="Add application documents"
           onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInputRef.current?.click(); } }}
           onClick={() => fileInputRef.current?.click()}
           className={`bubble-dropzone p-8 sm:p-12 text-center cursor-pointer transition-all ${dragActive ? "drag-active border-violet-600" : ""}`}
@@ -342,9 +342,9 @@ export default function ApplicationBinderPage() {
             <div className="flex items-center gap-2 text-sm font-display font-bold text-slate-900"><Gauge className="w-4 h-4 text-sky-600" /> Portal upload limit</div>
             <div className="flex flex-wrap gap-2" role="group" aria-label="Upload limit presets">
               {LIMIT_PRESETS.map((p) => (
-                <button key={p.id} type="button" title={p.hint} aria-pressed={limitId === p.id} onClick={() => setLimitId(p.id)} className={`px-3.5 py-1.5 rounded-full text-xs font-bold border whitespace-nowrap transition-all ${limitId === p.id ? "bg-sky-600 text-white border-sky-600 shadow-sm" : "bg-white text-sky-700 border-sky-200 hover:bg-sky-50"}`}>{p.label}</button>
+                <button key={p.id} type="button" title={p.hint} aria-pressed={limitId === p.id} onClick={() => setLimitId(p.id)} className={`px-3.5 py-1.5 rounded-full text-xs font-bold border whitespace-nowrap transition-all ${limitId === p.id ? "bg-sky-700 text-white border-sky-600 shadow-sm" : "bg-white text-sky-700 border-sky-200 hover:bg-sky-50"}`}>{p.label}</button>
               ))}
-              <button type="button" aria-pressed={limitId === "custom"} onClick={() => setLimitId("custom")} className={`px-3.5 py-1.5 rounded-full text-xs font-bold border whitespace-nowrap transition-all ${limitId === "custom" ? "bg-sky-600 text-white border-sky-600 shadow-sm" : "bg-white text-sky-700 border-sky-200 hover:bg-sky-50"}`}>Custom</button>
+              <button type="button" aria-pressed={limitId === "custom"} onClick={() => setLimitId("custom")} className={`px-3.5 py-1.5 rounded-full text-xs font-bold border whitespace-nowrap transition-all ${limitId === "custom" ? "bg-sky-700 text-white border-sky-600 shadow-sm" : "bg-white text-sky-700 border-sky-200 hover:bg-sky-50"}`}>Custom</button>
               {limitId === "custom" && (
                 <label className="flex items-center gap-2 text-xs text-slate-600 whitespace-nowrap">
                   <input type="number" min="0.1" step="0.1" value={customMb} onChange={(e) => setCustomMb(e.target.value)} className="w-20 rounded-xl border border-slate-200 bg-white px-2 py-1 text-sm" aria-label="Custom limit in MB" /> MB
@@ -449,6 +449,7 @@ export default function ApplicationBinderPage() {
             <a href={downloadUrl} download={sanitizeFileName(fileName)} className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full text-sm font-extrabold btn-bubble btn-bubble-emerald whitespace-nowrap">
               <Download className="w-5 h-5" /> Download Packet PDF
             </a>
+              <NextSteps from="/pdf/college-application-binder" />
             <p className="text-[11px] font-mono text-slate-500 break-all">{sanitizeFileName(fileName)}</p>
             {skippedRotated > 0 && <p className="text-xs text-amber-800">{skippedRotated} rotated {skippedRotated === 1 ? "page was" : "pages were"} left unnumbered. Fix their orientation with <a href="/pdf/organize" className="underline font-bold">Rotate &amp; Organize</a> first if every page needs a number.</p>}
             {over && <p className="text-xs text-amber-800">Next step: <a href="/pdf/compress" className="underline font-bold">compress this PDF to a target size</a>, then reopen it and check that small text is still readable.</p>}

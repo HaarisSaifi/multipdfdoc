@@ -1,4 +1,5 @@
 import React from "react";
+import { AnalyticsConsent } from "@/components/privacy/AnalyticsConsent";
 import { ShieldCheck, FileText, UserCheck, Mail, Lock, CheckCircle2, BookOpen } from "lucide-react";
 
 export function Footer() {
@@ -25,21 +26,13 @@ export function Footer() {
             </div>
             <div className="pt-2">
               <a
-                href="https://www.saashub.com/multipdf-doc?utm_source=badge&utm_campaign=badge&utm_content=multipdf-doc&badge_variant=color&badge_kind=approved"
+                href="https://www.saashub.com/multipdf-doc"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block hover:opacity-90 transition"
-                title="MultiPDFDoc Approved on SaaSHub"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-slate-700 font-semibold hover:border-violet-300 hover:text-violet-700 transition-colors whitespace-nowrap"
               >
-                <img
-                  src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1"
-                  alt="MultiPDFDoc badge"
-                  width={140}
-                  height={38}
-                  style={{ maxWidth: "140px" }}
-                  className="h-auto"
-                  loading="lazy"
-                />
+                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                Listed on SaaSHub
               </a>
             </div>
           </div>
@@ -68,6 +61,21 @@ export function Footer() {
               <li>
                 <a href="/pdf/redact" className="hover:text-violet-600 transition-colors">
                   Redact PDF Permanently
+                </a>
+              </li>
+              <li>
+                <a href="/pdf/flatten" className="hover:text-violet-600 transition-colors">
+                  Flatten PDF &amp; Remove Metadata
+                </a>
+              </li>
+              <li>
+                <a href="/pdf/watermark" className="hover:text-violet-600 transition-colors">
+                  Watermark PDF or ID Copy
+                </a>
+              </li>
+              <li>
+                <a href="/pdf/grayscale" className="hover:text-violet-600 transition-colors">
+                  PDF to Black and White
                 </a>
               </li>
               <li>
@@ -200,6 +208,31 @@ export function Footer() {
                   Invoice Discount and Tax Order
                 </a>
               </li>
+              <li>
+                <a href="/blog/watermark-aadhaar-passport-for-kyc-only" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Watermark an ID Copy
+                </a>
+              </li>
+              <li>
+                <a href="/blog/remove-pdf-metadata-author-location" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Remove PDF Metadata
+                </a>
+              </li>
+              <li>
+                <a href="/blog/ds-160-us-visa-photo-600x600-240kb" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  DS-160 Photo Rules
+                </a>
+              </li>
+              <li>
+                <a href="/blog/nvc-4mb-limit-combine-documents" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  NVC 4 MB Upload Guide
+                </a>
+              </li>
+              <li>
+                <a href="/blog/quarterly-estimated-tax-checklist-1099-2027" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  2027 Quarterly Tax Dates
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -273,6 +306,8 @@ export function Footer() {
             </ul>
           </div>
         </div>
+
+        <AnalyticsConsent measurementId={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />
 
         <div className="mt-12 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
           <p>© {new Date().getFullYear()} MultiPDF Doc. Architected by <a href="/author/haaris-saifi" className="hover:text-violet-700 underline font-medium text-slate-600">Haaris Saifi</a>. Core document tools run locally in your browser.</p>

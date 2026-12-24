@@ -26,6 +26,7 @@ import {
   AlertCircle,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 interface ExpenseItem {
   id: string;
@@ -452,6 +453,7 @@ export default function ExpenseRecordPage() {
                   >
                     Save PDF Record
                   </a>
+              <NextSteps from="/receipt" />
                 </div>
               )}
             </div>

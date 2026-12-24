@@ -136,7 +136,7 @@ export default function GpaConverterPage() {
               type="button"
               aria-pressed={preliminary}
               onClick={() => setPreliminary((v) => !v)}
-              className={`px-4 py-2 rounded-full text-xs font-bold border whitespace-nowrap shadow-sm transition-all ${preliminary ? "bg-emerald-600 text-white border-emerald-600" : "bg-white text-emerald-700 border-emerald-200 hover:bg-emerald-50"}`}
+              className={`px-4 py-2 rounded-full text-xs font-bold border whitespace-nowrap shadow-sm transition-all ${preliminary ? "bg-emerald-700 text-white border-emerald-700" : "bg-white text-emerald-700 border-emerald-200 hover:bg-emerald-50"}`}
             >
               {preliminary ? "Preliminary mode on" : "Turn on preliminary mode"}
             </button>

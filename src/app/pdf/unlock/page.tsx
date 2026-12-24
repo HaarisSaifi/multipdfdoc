@@ -16,6 +16,7 @@ import {
   AlertTriangle,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 export default function UnlockPdfPage() {
   const [file, setFile] = useState<File | null>(null);
@@ -232,6 +233,7 @@ export default function UnlockPdfPage() {
               </button>
 
               {downloadUrl && (
+                <>
                 <a
                   href={downloadUrl}
                   download={outputFileName}
@@ -240,6 +242,8 @@ export default function UnlockPdfPage() {
                   <Download className="w-4 h-4" />
                   <span>Download Unlocked PDF</span>
                 </a>
+                <NextSteps from="/pdf/unlock" />
+                </>
               )}
             </div>
 

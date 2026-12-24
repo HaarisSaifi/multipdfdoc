@@ -18,6 +18,7 @@ import {
   Plus,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 
 interface ImageItem {
   id: string;
@@ -340,6 +341,7 @@ export default function ImagesToPDFPage() {
                 <Download className="w-5 h-5" />
                 Download PDF Document
               </a>
+              <NextSteps from="/pdf/from-image" />
             </div>
           </div>
         )}

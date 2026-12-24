@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { FileText, Layers, Scissors, Minimize2, Image as ImageIcon, RotateCw, Lock, Sparkles, ArrowRight, Receipt, GraduationCap, Hash, Unlock, Clock, TrendingUp, FolderOpen, Crop, PenLine, EyeOff, Calculator } from "lucide-react";
+import { FileText, Layers, Scissors, Minimize2, Image as ImageIcon, RotateCw, Lock, Sparkles, ArrowRight, Receipt, GraduationCap, Hash, Unlock, Clock, TrendingUp, FolderOpen, Crop, PenLine, EyeOff, Calculator, Eraser, Stamp, Contrast } from "lucide-react";
 
 export function ToolDirectory() {
   const [selectedCategory, setSelectedCategory] = useState<"all" | "pdf" | "image" | "business" | "academic">("all");
@@ -34,6 +34,45 @@ export function ToolDirectory() {
       borderHover: "hover:border-rose-300",
       badge: "TEXT REMOVED",
       badgeColor: "bg-rose-50 text-rose-700 border-rose-200",
+    },
+    {
+      id: "flatten",
+      category: "pdf",
+      title: "Flatten PDF & Remove Metadata",
+      description: "Lock form answers and comments into the page, and remove the author, dates, photo location and other hidden data.",
+      href: "/pdf/flatten",
+      icon: Eraser,
+      iconColor: "text-sky-600",
+      iconBg: "bg-sky-50 border-sky-100",
+      borderHover: "hover:border-sky-300",
+      badge: "HIDDEN DATA",
+      badgeColor: "bg-sky-50 text-sky-700 border-sky-200",
+    },
+    {
+      id: "watermark",
+      category: "pdf",
+      title: "Add Watermark to PDF",
+      description: "Stamp FOR KYC ONLY, CONFIDENTIAL, DRAFT or your own text across a PDF or ID photo, as a layer or merged into the page.",
+      href: "/pdf/watermark",
+      icon: Stamp,
+      iconColor: "text-amber-600",
+      iconBg: "bg-amber-50 border-amber-100",
+      borderHover: "hover:border-amber-300",
+      badge: "KYC COPIES",
+      badgeColor: "bg-amber-50 text-amber-700 border-amber-200",
+    },
+    {
+      id: "grayscale",
+      category: "pdf",
+      title: "PDF to Black and White",
+      description: "Turn color pages into grayscale, or into true 1-bit black and white at 300 DPI for court filing and low-ink printing.",
+      href: "/pdf/grayscale",
+      icon: Contrast,
+      iconColor: "text-indigo-600",
+      iconBg: "bg-indigo-50 border-indigo-100",
+      borderHover: "hover:border-indigo-300",
+      badge: "300 DPI 1-BIT",
+      badgeColor: "bg-indigo-50 text-indigo-700 border-indigo-200",
     },
     {
       id: "merge",
@@ -84,7 +123,7 @@ export function ToolDirectory() {
       iconColor: "text-indigo-600",
       iconBg: "bg-indigo-50 border-indigo-100",
       borderHover: "hover:border-indigo-300",
-      badge: "BATES STAMP",
+      badge: "PAGE NUMBERS",
       badgeColor: "bg-indigo-50 text-indigo-700 border-indigo-200",
     },
     {

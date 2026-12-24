@@ -3,10 +3,12 @@
 import React, { useEffect, useRef, useState } from "react";
 import { AlertCircle, CalendarDays, CheckCircle2, Download, FileText, PenLine, RefreshCw, ShieldCheck, Type, Upload } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 import { PageStage } from "@/components/pdf/PageStage";
 import { PdfDropzone } from "@/components/pdf/PdfDropzone";
 import { useDownloadUrl } from "@/lib/use-download-url";
 import { stampImages, type PageBox } from "@/lib/pdf/stamp-images";
+import { isDigitallySigned } from "@/lib/pdf/metadata";
 import { openPdf } from "@/lib/pdf/render-page";
 
 type Mode = "draw" | "type" | "upload";
@@ -57,12 +59,6 @@ async function photoCanvas(file: File, removePaper: boolean) {
     ctx.putImageData(image, 0, 0);
   }
   return trim(canvas);
-}
-
-/** Government forms often carry a "usage rights" signature (UR3), which is not a person's signature. */
-function isDigitallySigned(bytes: Uint8Array) {
-  const text = new TextDecoder("latin1").decode(bytes);
-  return text.includes("/ByteRange") && !text.includes("/UR3");
 }
 
 export default function SignPdfPage() {
@@ -216,6 +212,7 @@ export default function SignPdfPage() {
                 <div role="status" className="p-5 rounded-3xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
                   <p className="text-sm font-bold text-slate-900">Your signed PDF is ready</p>
                   <a href={downloadUrl} download={`signed_${file.name}`} className="w-full py-3 text-sm btn-bubble btn-bubble-emerald gap-2"><Download className="w-4 h-4" />Download signed PDF</a>
+              <NextSteps from="/pdf/sign" />
                 </div>
               )}
             </div>

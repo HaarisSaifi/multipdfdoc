@@ -18,6 +18,7 @@ import {
   RotateCcw,
 } from "lucide-react";
 import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
+import { NextSteps } from "@/components/seo/NextSteps";
 import { JsonLd } from "@/components/seo/JsonLd";
 
 type Mode = "photo" | "signature";
@@ -266,7 +267,7 @@ export default function PortalResizerPage() {
 
   const pillClass = (active: boolean, tone: "sky" | "amber" | "violet") => {
     const map = {
-      sky: active ? "bg-sky-600 text-white border-sky-600" : "bg-white text-sky-700 border-sky-200 hover:bg-sky-50",
+      sky: active ? "bg-sky-700 text-white border-sky-700" : "bg-white text-sky-700 border-sky-200 hover:bg-sky-50",
       amber: active ? "bg-amber-500 text-white border-amber-500" : "bg-white text-amber-700 border-amber-200 hover:bg-amber-50",
       violet: active ? "bg-violet-600 text-white border-violet-600" : "bg-white text-violet-700 border-violet-200 hover:bg-violet-50",
     };
@@ -409,7 +410,6 @@ export default function PortalResizerPage() {
             onDrop={(e) => { e.preventDefault(); setDragActive(false); loadFile(e.dataTransfer.files); }}
             role="button"
             tabIndex={0}
-            aria-label={`Add a ${mode} image`}
             onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInputRef.current?.click(); } }}
             onClick={() => fileInputRef.current?.click()}
             className={`bubble-dropzone p-8 sm:p-12 text-center cursor-pointer transition-all ${dragActive ? "drag-active border-violet-600" : ""}`}
@@ -553,6 +553,7 @@ export default function PortalResizerPage() {
               <a href={downloadUrl} download={result.name} className="inline-flex items-center gap-2.5 px-7 py-3 rounded-full text-sm font-extrabold btn-bubble btn-bubble-emerald whitespace-nowrap">
                 <Download className="w-5 h-5" /> Download {format === "png" ? "PNG" : "JPG"}
               </a>
+              <NextSteps from="/image/portal-resizer" />
             </div>
           </div>
         )}
