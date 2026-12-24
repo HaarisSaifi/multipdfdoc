@@ -23,6 +23,7 @@ import {
   Hash,
   GraduationCap,
   BookOpen,
+  PenLine,
 } from "lucide-react";
 
 export function Navbar() {
@@ -78,17 +79,21 @@ export function Navbar() {
   };
 
   const mainTools = [
-    { name: "Merge PDF", href: "/pdf/merge", icon: Layers, color: "text-violet-600", hoverBg: "hover:bg-violet-50 hover:text-violet-700" },
-    { name: "Split & Extract", href: "/pdf/split", icon: Scissors, color: "text-rose-600", hoverBg: "hover:bg-rose-50 hover:text-rose-700" },
-    { name: "Compress (200KB)", href: "/pdf/compress", icon: Minimize2, color: "text-sky-600", hoverBg: "hover:bg-sky-50 hover:text-sky-700" },
-    { name: "OCR to Text", href: "/pdf/to-text", icon: Sparkles, color: "text-amber-600", hoverBg: "hover:bg-amber-50 hover:text-amber-700" },
-    { name: "Invoice Maker", href: "/invoice", icon: FileText, color: "text-indigo-600", hoverBg: "hover:bg-indigo-50 hover:text-indigo-700" },
+    { name: "Merge", href: "/pdf/merge", icon: Layers, color: "text-violet-600", hoverBg: "hover:bg-violet-50 hover:text-violet-700" },
+    { name: "Split", href: "/pdf/split", icon: Scissors, color: "text-rose-600", hoverBg: "hover:bg-rose-50 hover:text-rose-700" },
+    { name: "Compress", href: "/pdf/compress", icon: Minimize2, color: "text-sky-600", hoverBg: "hover:bg-sky-50 hover:text-sky-700" },
+    { name: "Sign PDF", href: "/pdf/sign", icon: PenLine, color: "text-emerald-600", hoverBg: "hover:bg-emerald-50 hover:text-emerald-700" },
+    { name: "OCR", href: "/pdf/to-text", icon: Sparkles, color: "text-amber-600", hoverBg: "hover:bg-amber-50 hover:text-amber-700" },
+    { name: "Invoice", href: "/invoice", icon: FileText, color: "text-indigo-600", hoverBg: "hover:bg-indigo-50 hover:text-indigo-700" },
     { name: "Guides", href: "/blog", icon: BookOpen, color: "text-rose-600", hoverBg: "hover:bg-rose-50 hover:text-rose-700" },
   ];
 
   const searchable = [
     { title: "Compliance & Technical Guides", desc: "PDF compression and portal limits, freelance invoice rules, and GPA admissions guides", href: "/blog", badge: "BLOG" },
     { title: "PDF & Image to Text OCR", desc: "Copy PDF text and recognize printed English scans locally", href: "/pdf/to-text", badge: "LOCAL OCR" },
+    { title: "Sign PDF Without Uploading", desc: "Draw, type or upload a signature and add the date", href: "/pdf/sign", badge: "NEW" },
+    { title: "Redact PDF Permanently", desc: "Black out SSN, Aadhaar, bank details and hidden text", href: "/pdf/redact", badge: "NEW" },
+    { title: "Freelance Rate & 1099 Tax Calculator", desc: "Self-employment tax, quarterly payments and hourly rate", href: "/calc/freelance-tax", badge: "2027" },
     { title: "Merge PDF Files", desc: "Combine multiple PDFs into one document locally", href: "/pdf/merge", badge: "POPULAR" },
     { title: "Split PDF Pages", desc: "Extract specific page spans or single chapters", href: "/pdf/split", badge: "FAST" },
     { title: "Compress PDF to 200KB / 100KB", desc: "Reduce file size for government and job portals", href: "/pdf/compress", badge: "TARGET" },
@@ -143,7 +148,7 @@ export function Navbar() {
               <span className="font-display font-extrabold text-base sm:text-lg tracking-tight text-slate-900">
                 MultiPDF <span className="text-violet-600">Doc</span>
               </span>
-              <span className="hidden xl:inline-flex items-center gap-1 text-[10px] px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-bold border border-emerald-200/80 shadow-sm">
+              <span className="hidden min-[1366px]:inline-flex items-center gap-1 text-[10px] px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-bold border border-emerald-200/80 shadow-sm">
                 <ShieldCheck className="w-3 h-3 text-emerald-600" />
                 Local Core Tools
               </span>

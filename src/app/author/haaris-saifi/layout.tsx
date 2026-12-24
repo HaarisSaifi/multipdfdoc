@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Haaris Saifi — Systems Architect & Founder | Jamia Hamdard CSE Graduate",
+  title: { absolute: "Haaris Saifi: Software Engineer, Founder of MultiPDF Doc" },
   description:
-    "Official profile of Haaris Saifi (Haaris), Computer Science & Engineering (CSE) graduate from Jamia Hamdard University, software engineer, systems architect, and founder of MultiPDF Doc. Creator of client-side WebAssembly systems, LegalZoo, Umazah Care, and high-performance digital platforms.",
+    "Haaris Saifi is a software engineer, Jamia Hamdard computer science graduate and founder of MultiPDF Doc and LegalZoo. See his projects and background.",
   alternates: {
     canonical: "https://multipdfdoc.com/author/haaris-saifi",
   },

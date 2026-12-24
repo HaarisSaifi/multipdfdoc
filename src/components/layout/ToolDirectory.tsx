@@ -2,13 +2,39 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { FileText, Layers, Scissors, Minimize2, Image as ImageIcon, RotateCw, Lock, Sparkles, ArrowRight, Receipt, GraduationCap, Hash, Unlock, Clock, TrendingUp, FolderOpen, Crop } from "lucide-react";
+import { FileText, Layers, Scissors, Minimize2, Image as ImageIcon, RotateCw, Lock, Sparkles, ArrowRight, Receipt, GraduationCap, Hash, Unlock, Clock, TrendingUp, FolderOpen, Crop, PenLine, EyeOff, Calculator } from "lucide-react";
 
 export function ToolDirectory() {
   const [selectedCategory, setSelectedCategory] = useState<"all" | "pdf" | "image" | "business" | "academic">("all");
 
   const tools = [
     // PDF Tools
+    {
+      id: "sign",
+      category: "pdf",
+      title: "Sign PDF",
+      description: "Draw, type or upload your signature, place it on any page with the date, and download the signed PDF. No account or upload.",
+      href: "/pdf/sign",
+      icon: PenLine,
+      iconColor: "text-emerald-600",
+      iconBg: "bg-emerald-50 border-emerald-100",
+      borderHover: "hover:border-emerald-300",
+      badge: "NO UPLOAD",
+      badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
+    },
+    {
+      id: "redact",
+      category: "pdf",
+      title: "Redact PDF Permanently",
+      description: "Black out SSNs, account numbers and names. Marked pages are rebuilt as images, so the hidden text is removed from the file.",
+      href: "/pdf/redact",
+      icon: EyeOff,
+      iconColor: "text-rose-600",
+      iconBg: "bg-rose-50 border-rose-100",
+      borderHover: "hover:border-rose-300",
+      badge: "TEXT REMOVED",
+      badgeColor: "bg-rose-50 text-rose-700 border-rose-200",
+    },
     {
       id: "merge",
       category: "pdf",
@@ -195,6 +221,20 @@ export function ToolDirectory() {
       borderHover: "hover:border-emerald-300",
       badge: "IRS PUB 463 LOG",
       badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
+    },
+
+    {
+      id: "freelance-tax",
+      category: "business",
+      title: "Freelance Rate & 1099 Tax Calculator",
+      description: "Find the hourly rate that covers self-employment tax, expenses and unpaid hours, or estimate what you owe on 1099 income.",
+      href: "/calc/freelance-tax",
+      icon: Calculator,
+      iconColor: "text-violet-600",
+      iconBg: "bg-violet-50 border-violet-100",
+      borderHover: "hover:border-violet-300",
+      badge: "2026 · 2027 TAX",
+      badgeColor: "bg-violet-50 text-violet-700 border-violet-200",
     },
 
     // Academic & Calculators

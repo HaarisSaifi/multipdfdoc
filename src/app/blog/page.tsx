@@ -20,6 +20,90 @@ export default function BlogIndexPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
 
   const articles = [
+    {
+      slug: "redact-pdf-black-box-not-enough",
+      title: "How to Redact a PDF So Hidden Text Can’t Be Copied Back",
+      description: "See why a black box leaves words behind, test any PDF in ten seconds, and remove the text for good.",
+      category: "Security & Privacy",
+      readTime: "5 min read",
+      date: "December 24, 2026",
+      badge: "REDACTION",
+      badgeColor: "bg-violet-50 text-violet-700 border-violet-200",
+      featuredTool: "Redact PDF",
+      featuredToolHref: "/pdf/redact",
+    },
+    {
+      slug: "redact-bank-statement-rental-application",
+      title: "What to Black Out on a Bank Statement for a Landlord",
+      description: "A line-by-line checklist of what a landlord needs to see and what you can hide.",
+      category: "Security & Privacy",
+      readTime: "5 min read",
+      date: "December 24, 2026",
+      badge: "RENTAL PAPERWORK",
+      badgeColor: "bg-violet-50 text-violet-700 border-violet-200",
+      featuredTool: "Redact PDF",
+      featuredToolHref: "/pdf/redact",
+    },
+    {
+      slug: "sign-pdf-without-uploading",
+      title: "How to Sign a PDF Without Uploading It or Printing It",
+      description: "Draw, type or photograph your signature, and learn when a simple e-signature is enough.",
+      category: "PDF Workflows",
+      readTime: "5 min read",
+      date: "December 24, 2026",
+      badge: "E-SIGNATURE",
+      badgeColor: "bg-violet-50 text-violet-700 border-violet-200",
+      featuredTool: "Sign PDF",
+      featuredToolHref: "/pdf/sign",
+    },
+    {
+      slug: "sign-w9-pdf-irs-electronic-signature-rules",
+      title: "Sign a W-9 Electronically: New IRS Rules and Safe Steps",
+      description: "What a client can accept since December 2026, and why a typed name alone may be rejected.",
+      category: "Business & Finance",
+      readTime: "5 min read",
+      date: "December 24, 2026",
+      badge: "2026 IRS UPDATE",
+      badgeColor: "bg-indigo-50 text-indigo-700 border-indigo-200",
+      featuredTool: "Sign PDF",
+      featuredToolHref: "/pdf/sign",
+    },
+    {
+      slug: "freelance-hourly-rate-1099-tax",
+      title: "How to Set a Freelance Hourly Rate That Covers 1099 Tax",
+      description: "Turn the pay you want into an hourly rate, with 2027 tax figures and a worked $60,000 example.",
+      category: "Business & Finance",
+      readTime: "5 min read",
+      date: "December 24, 2026",
+      badge: "PRICING & TAX",
+      badgeColor: "bg-indigo-50 text-indigo-700 border-indigo-200",
+      featuredTool: "Freelance Tax Calculator",
+      featuredToolHref: "/calc/freelance-tax",
+    },
+    {
+      slug: "increase-signature-photo-size-kb",
+      title: "Increase Signature or Photo Size in KB for Exam Portals",
+      description: "Fix a photo or signature that is under the minimum size, without padding or blurring it.",
+      category: "Immigration & Legal",
+      readTime: "5 min read",
+      date: "December 24, 2026",
+      badge: "EXAM PORTALS",
+      badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
+      featuredTool: "Photo & Signature Resizer",
+      featuredToolHref: "/image/portal-resizer",
+    },
+    {
+      slug: "invoice-discount-before-or-after-tax",
+      title: "Invoice Discount Before or After Tax? Formula and Examples",
+      description: "The right order for line totals, discounts and tax, with early-payment terms and rounding.",
+      category: "Business & Finance",
+      readTime: "5 min read",
+      date: "December 24, 2026",
+      badge: "INVOICING",
+      badgeColor: "bg-indigo-50 text-indigo-700 border-indigo-200",
+      featuredTool: "Invoice Generator",
+      featuredToolHref: "/invoice",
+    },
 {
     "slug": "pdf-page-numbers-skip-cover",
     "title": "Add PDF Page Numbers Starting on Page 3",
@@ -46,7 +130,7 @@ export default function BlogIndexPage() {
 },
 {
     "slug": "pdf-compression-keep-text-selectable",
-    "title": "Compress PDF While Keeping Text Selectable",
+    "title": "Compress a PDF and Keep Text Selectable (Lossless vs Raster)",
     "description": "Compare lossless and raster results, inspect a real text layer, and choose a readable size target.",
     "category": "PDF Workflows",
     "readTime": "7 min read",
@@ -97,9 +181,9 @@ export default function BlogIndexPage() {
     },
     {
       slug: "zero-knowledge-pdf-privacy-cloud-converter-risks",
-      title: "Local PDF Processing and Cloud Uploads: How to Check the Privacy Boundary",
+      title: "Local PDF Tools vs Cloud Uploads: Check Where Files Go",
       description:
-        "An engineering security breakdown of why uploading NDA agreements, medical records, and tax returns to cloud PDF converters introduces third-party data risks.",
+        "Check whether a PDF site uploads your file, what stays on your device, and what a local tool cannot protect.",
       category: "Security & Privacy",
       readTime: "7 min read",
       date: "September 12, 2026",
@@ -155,7 +239,7 @@ export default function BlogIndexPage() {
             </span>
           </h1>
           <p className="mt-3 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto">
-            Clear workflows, public practice files and primary references for PDF tasks, invoice records and GPA calculations.
+            Step-by-step help for signing, redacting, compressing and numbering PDFs, plus freelance billing, exam uploads and GPA.
           </p>
         </div>
 

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s | MultiPDF Doc",
   },
   description:
-    "Merge, compress, convert, and manage multi-PDF documents 100% locally in your browser. Zero server uploads, instant WebAssembly speed, and private document processing.",
+    "Sign, redact, merge and compress PDFs in your browser. Free tools with no uploads, no account and no watermark, plus invoice, tax and GPA calculators.",
   alternates: {
     canonical: "https://multipdfdoc.com",
     types: {
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "MultiPDF Doc — Free In-Browser PDF & Document Suite",
     description:
-      "Merge, compress, convert, and manage multi-PDF documents 100% locally in your browser. Zero server uploads, instant WebAssembly speed, and private document processing.",
+      "Sign, redact, merge and compress PDFs in your browser. Free tools with no uploads, no account and no watermark, plus invoice, tax and GPA calculators.",
     url: "https://multipdfdoc.com",
     siteName: "MultiPDF Doc",
     locale: "en_US",

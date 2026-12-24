@@ -6,6 +6,25 @@ const pdfjs = { title: "PDF.js rendering and text extraction", publisher: "Mozil
 const irs = { title: "Travel and expense recordkeeping", publisher: "IRS", url: "https://www.irs.gov/publications/p463" };
 const uc = { title: "GPA calculation requirements", publisher: "University of California", url: "https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/gpa-requirement.html" };
 export const toolSources: Record<string, SourceCitation[]> = {
+  "pdf/sign": [
+    { title: "15 U.S.C. 7006, definition of electronic signature", publisher: "U.S. Government Publishing Office", url: "https://www.govinfo.gov/link/uscode/15/7006?link-type=html" },
+    { title: "15 U.S.C. 7003, exceptions to the ESIGN Act", publisher: "U.S. House Office of the Law Revision Counsel", url: "https://uscode.house.gov/us/usc/t15/s7003/" },
+    { title: "Announcement 2026-20, electronic signatures on Form W-9", publisher: "IRS", url: "https://www.irs.gov/pub/irs-drop/a-26-20.pdf" },
+    pdf,
+  ],
+  "pdf/redact": [
+    { title: "Proper redaction techniques", publisher: "U.S. District Court, Northern District of Alabama", url: "https://www.alnd.uscourts.gov/proper-redaction-techniques" },
+    { title: "Rule 5.2, Privacy protection for filings made with the court", publisher: "Cornell Legal Information Institute", url: "https://www.law.cornell.edu/rules/frcp/rule_5.2" },
+    { title: "What is masked Aadhaar?", publisher: "UIDAI", url: "https://www.uidai.gov.in/283-faqs/aadhaar-online-services/e-aadhaar/1887-what-is-masked-aadhaar.html" },
+    pdfjs,
+  ],
+  "calc/freelance-tax": [
+    { title: "Self-employment tax (Social Security and Medicare taxes)", publisher: "IRS", url: "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" },
+    { title: "Contribution and benefit base", publisher: "Social Security Administration", url: "https://www.ssa.gov/oact/cola/cbb.html" },
+    { title: "Revenue Procedure 2025-32, 2026 inflation adjustments", publisher: "IRS", url: "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" },
+    { title: "Revenue Procedure 2026-35, 2027 inflation adjustments", publisher: "IRS", url: "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" },
+    { title: "Estimated taxes", publisher: "IRS", url: "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" },
+  ],
   "pdf/merge": [pdf, qpdf], "pdf/split": [pdf, qpdf], "pdf/from-image": [pdf], "pdf/organize": [pdf], "pdf/page-numbers": [pdf], "pdf/protect": [qpdf], "pdf/unlock": [qpdf], "invoice": [pdf, { title: "1099-NEC reporting instructions", publisher: "IRS", url: "https://www.irs.gov/instructions/i1099mec" }
 ], "receipt": [irs
 ], "calc/gpa": [uc

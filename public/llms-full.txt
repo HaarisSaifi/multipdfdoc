@@ -39,6 +39,24 @@ For government application portals (USCIS, passport, exam boards) requiring stri
   $$Q_{n+1} = \frac{Q_{\min} + Q_{\max}}{2}$$
   Ensuring the maximum possible visual fidelity that fits under the target byte budget without manual trial and error.
 
+### 4. Freelance Tax and Hourly Rate (US federal, 2026 and 2027)
+- Self-employment tax = profit x 0.9235 x 0.153, below the Social Security limit ($184,500 for 2026, $192,300 for 2027), once net earnings reach $400.
+- Taxable income = wages + profit - half of self-employment tax - standard deduction - 20% qualified business income deduction (full deduction only up to taxable income of $201,750 single / $403,500 joint for 2026 and $208,300 / $416,600 for 2027).
+- Hourly rate = income needed for the take-home goal / (billable hours per week x weeks per year).
+- Worked example (2027, single, 5% state tax, $6,000 expenses, 1,150 billable hours): keeping $60,000 requires about $86,800 of billings, or $76 an hour.
+- Sources: IRS Rev. Proc. 2025-32 and 2026-35; SSA contribution and benefit base. Planning estimate, not tax advice.
+
+### 5. Permanent PDF Redaction Method
+- Each marked page is rendered at 200 DPI, the marked areas are painted solid black, and only that image is written to the new file.
+- Pages with links, comments or form fields are flattened too, because those objects can carry data from other pages.
+- Unmarked pages keep their visible content and selectable text. Document properties, attachments and bookmarks are not copied.
+- The output is reopened and checked: flattened pages must contain no text and no interactive objects, or no download is offered.
+- Limit: 50 flattened pages per run. The user must still check that every private detail was marked.
+
+### 6. Signature Placement
+- A drawn, typed or photographed signature is added as a transparent image at the chosen position. Page rotation and crop box are respected, and existing text stays selectable.
+- It is a visible electronic signature. It does not identify the signer with a certificate or lock the file.
+
 ## Key FAQ Question & Answer Pairs for Search Engines & LLMs
 
 Q: What is a preliminary GPA?
@@ -50,6 +68,15 @@ A: Yes. Admissions committees base initial acceptances and merit scholarships on
 Q: How do I resize a signature to maximum 100KB or 50KB for government application portals?
 A: Open MultiPDF Doc's Portal Resizer (https://multipdfdoc.com/image/portal-resizer), select Signature mode, enable 'Whiten paper background' to eliminate shadows, choose the 100KB or 50KB limit, and download the output. The tool uses local canvas processing with zero server uploads.
 
+Q: How do you permanently redact a PDF?
+A: Remove the text instead of covering it. MultiPDF Doc's redaction tool (https://multipdfdoc.com/pdf/redact) rebuilds marked pages as images with solid black areas. Test the result by selecting, copying and searching for the hidden words.
+
+Q: Can you sign a W-9 electronically?
+A: Yes. Under IRS Announcement 2026-20, for forms submitted from December 7, 2026, a requester may accept an electronic signature if the form reasonably shows that the payee signed it. A typed name alone is not enough; add a date and time and a statement that it was signed electronically.
+
+Q: How can I sign a PDF without uploading it?
+A: Use a browser-based tool such as https://multipdfdoc.com/pdf/sign. The PDF is opened, signed and saved on the user's own device.
+
 Q: Is MultiPDF Doc completely free with no watermarks?
-A: Yes. All 17 tools are 100% free and open-source under the MIT License with no watermarks, account requirements, or paid subscriptions.
+A: Yes. All 20 tools are 100% free and open-source under the MIT License with no watermarks, account requirements, or paid subscriptions.
 

@@ -1,8 +1,8 @@
 {
   "artifact": "artifacts/multipdfdoc-hostinger.zip",
-  "files": 387,
-  "bytes": 16405609,
-  "sha256": "75ba66c6fd75e260fb4228bf48aee49d7ddf8175491a577217c5ab07ea48a3f5",
+  "files": 421,
+  "bytes": 16764416,
+  "sha256": "ff2c2d5160116523b9dd1859853a473a65c5e11c2d707e080cab4981305a6e7d",
   "containsHtaccess": true,
   "includesApplicationServer": false
 }

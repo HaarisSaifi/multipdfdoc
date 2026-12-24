@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Editorial, Testing & Corrections Policy — MultiPDF Doc",
+  title: "Editorial, Testing & Corrections Policy",
   description:
-    "Comprehensive guidelines on research methodology, automated WebAssembly testing standards, primary source citations, and corrections protocol for MultiPDF Doc at multipdfdoc.com.",
+    "How MultiPDF Doc researches its guides, tests its tools, cites primary sources, uses AI assistance and corrects mistakes that readers report.",
   alternates: {
     canonical: "https://multipdfdoc.com/editorial-policy",
   },

@@ -4,7 +4,7 @@ import { toolSources } from "@/content/tool-supplements";
 import type { Metadata } from "next";
 
 const title = "Photo & Signature Resizer & Validator (20KB, 50KB, 80KB, 100KB)";
-const description = "Resize, validate, or adjust photos and handwritten signatures to exact pixel sizes and 20KB–100KB caps for GATE, exam, visa, and job portals locally in your browser.";
+const description = "Resize and check photos or signatures for GATE, exam, visa and job portals. Set exact pixels and a 20KB to 100KB limit. Free, with nothing uploaded.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

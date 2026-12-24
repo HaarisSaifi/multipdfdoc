@@ -2,9 +2,25 @@ import type { ArticleContent } from "@/components/seo/ArticleGuide";
 
 export const compressionArticle: ArticleContent = {
   title: "Compress PDF to 200KB or Portal Limits (USCIS & Passport Guide)",
-  description: "Step-by-step guide to compress PDF files to 200KB or government portal size limits for USCIS, CEAC, and passport uploads while maintaining readable evidence.",
+  description: "Compress a PDF to 200KB, or to the limit your USCIS, CEAC or passport upload really sets, and keep every name, date and stamp in the file readable.",
   published: "2026-09-18",
-  updated: "2026-12-17",
+  updated: "2026-12-24",
+  quickAnswer: {
+    question: "How do I compress a PDF to 200KB?",
+    answer: "Open the PDF in a local compressor, choose the 200KB target and check the result page by page. Text documents usually shrink cleanly. Long color scans may not fit without blurring, so first confirm the real limit: many government portals accept several megabytes, not 200KB.",
+  },
+  comparison: {
+    heading: "PDF size limits: what the portal says and what to do",
+    headers: ["Situation", "Limit to aim for", "Best first step"],
+    rows: [
+      ["NVC / CEAC immigrant visa documents", "4 MB per document", "Keep color, scan at a readable size"],
+      ["USCIS online filing", "Shown in your form’s upload field", "Read the field before compressing"],
+      ["Portal that states 200KB", "200KB, with a small margin", "Lossless mode, then adaptive mode"],
+      ["File already under the limit", "No change needed", "Upload the clear original"],
+      ["Long color scan over the limit", "The portal’s own maximum", "Re-scan or split if the rules allow"],
+    ],
+    note: "The 4 MB figure comes from the State Department’s NVC scanning instructions. Check the page again on the day you upload.",
+  },
   tool: { href: "/pdf/compress", label: "Open the local PDF compressor" },
   sections: [
     { heading: "Start with your actual portal, not a search keyword", content: `A search for a 200KB PDF compressor does not establish that your government application requires a 200KB file. Different agencies, forms and attachment fields have different instructions. Keep the upload screen open and write down the permitted file types and maximum size before changing your evidence. If your document already meets those requirements and remains readable, compression may add risk without helping the application.
@@ -53,12 +69,31 @@ export const invoiceArticle: ArticleContent = {
   title: "Freelance Invoice Terms & 2026 1099-NEC Guide (Free PDF Maker)",
   description: "Master freelance invoice payment terms (Net 15, Net 30), late fee clauses, accurate subtotal tax calculations, and 2026 IRS 1099-NEC reporting guidelines.",
   published: "2026-09-16",
-  updated: "2026-12-17",
+  updated: "2026-12-24",
+  quickAnswer: {
+    question: "What payment terms should a freelancer put on an invoice?",
+    answer: "Use the terms in your contract. Net 15 or Net 30 is common, and new clients can be asked for a deposit or payment on receipt. Write an actual due date, the accepted payment methods and any agreed late fee, so the client does not have to work anything out.",
+  },
+  comparison: {
+    heading: "Freelance invoice payment terms compared",
+    headers: ["Term", "Payment is due", "Works well for", "Watch out for"],
+    rows: [
+      ["Due on receipt", "As soon as the invoice arrives", "Small jobs, new clients", "Large companies rarely pay this fast"],
+      ["Net 15", "15 days after the invoice date", "Regular small-business clients", "State the exact date"],
+      ["Net 30", "30 days after the invoice date", "Companies with an accounts team", "Plan your cash for a month’s wait"],
+      ["2/10 Net 30", "2% off within 10 days, full in 30", "Clients who can pay early", "You earn less if they use it"],
+      ["50% deposit", "Half before work starts", "Projects and first-time clients", "Agree what happens if it is cancelled"],
+    ],
+    note: "Late fees and deposits depend on your contract and local law.",
+  },
   tool: { href: "/invoice", label: "Open the free PDF invoice generator" },
   related: [
     { href: "/invoice", label: "Free PDF invoice generator: itemized lines, tax, discount and Net 30 due dates" },
     { href: "/receipt", label: "Expense record log for receipts you need to keep" },
     { href: "/pdf/protect", label: "Password-protect an invoice PDF before emailing it" },
+    { href: "/calc/freelance-tax", label: "Estimate 1099 tax and the hourly rate you need" },
+    { href: "/blog/invoice-discount-before-or-after-tax", label: "Apply a discount before or after tax" },
+    { href: "/blog/sign-w9-pdf-irs-electronic-signature-rules", label: "Sign the W-9 your client asks for" },
   ],
   sections: [
     { heading: "An invoice records a request for payment", content: `An invoice explains who is requesting payment, what was supplied and how much is due. It is a practical business record. Sending a PDF does not automatically create a binding agreement to new fees, establish the tax treatment of a transaction or prove that the client accepted the work. Start with the agreement you already made, then use the invoice to describe the amount payable under that agreement.
@@ -76,7 +111,7 @@ For a simple example, four units at USD 25 produce a USD 100 subtotal. A ten per
     { heading: "Use the generator without losing information", content: `Enter the sender and client names, issue date, due date and line descriptions. Select the intended currency; currency codes in the PDF make amounts easier to distinguish when symbols are shared between countries. Add your verified payment instructions and any reference the client requires. Generate the PDF, open it and compare it with the on-screen entries before sending it.
 
 The built-in PDF font supports common Latin text and typography but not every writing system. Unsupported characters produce an error rather than being quietly removed. Use software with an appropriate font when your invoice needs another script. The export supports additional pages so long item lists and payment notes are not pushed below the page edge. If you edit any input after generation, the old download link is cleared; generate a fresh copy so a stale invoice is not accidentally sent with changed totals.` },
-    { heading: "Separate invoicing from U.S. information reporting", content: `An invoice and Form 1099-NEC perform different jobs. The invoice asks the customer to pay. A qualifying payer uses an information return to report payments under the applicable rules. The IRS instructions for 2026 state a USD 2,000 threshold for certain reportable payments after 2025, with potential inflation adjustments beginning in 2027. Exceptions and payment methods matter, so check the current instructions for the payer and transaction.
+    { heading: "Separate invoicing from U.S. information reporting", content: `An invoice and Form 1099-NEC perform different jobs. The invoice asks the customer to pay. A qualifying payer uses an information return to report payments under the applicable rules. The IRS instructions for 2026 state a USD 2,000 threshold for certain reportable payments after 2025. Revenue Procedure 2026-35 raises the figure to USD 2,100 for payments made in 2027. Exceptions and payment methods matter, so check the current instructions for the payer and transaction.
 
 This reporting threshold is not a general tax-free income allowance. Do not assume that receiving no form means revenue can be omitted from your records or return. Keep your billing ledger distinct from the customer's reporting decision. If a customer requests a tax form, confirm the recipient and send it securely. The invoice generator does not prepare information returns, decide entity exemptions or determine your income-tax obligations. Consult a qualified accountant for those questions.` },
     { heading: "Build a record trail that survives corrections", content: `Use a stable invoice reference and keep a record of what each version means. If you discover an error before sending, correct the draft and generate a new copy. If the client already received the invoice, identify the correction clearly rather than sending a different amount under an indistinguishable file name. Tell the client which version replaces the earlier one and keep the correspondence.
@@ -98,6 +133,7 @@ Open every page of the output and inspect long descriptions and notes. Ensure th
   ],
   sources: [
     { title: "Forms 1099-MISC and 1099-NEC instructions", publisher: "IRS", url: "https://www.irs.gov/instructions/i1099mec" },
+    { title: "Revenue Procedure 2026-35, 2027 inflation adjustments", publisher: "IRS", url: "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" },
     { title: "How long should I keep records?", publisher: "IRS", url: "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records" },
     { title: "PDF creation and font APIs", publisher: "pdf-lib project", url: "https://pdf-lib.js.org/" },
   ],
@@ -105,7 +141,7 @@ Open every page of the output and inspect long descriptions and notes. Ensure th
 
 export const gpaArticle: ArticleContent = {
   title: "Preliminary GPA vs. Cumulative & Weighted GPA (Free Calculator)",
-  description: "Preliminary GPA meaning, cumulative vs. weighted GPA differences, and how colleges review 6th/7th semester transcripts. Try our free unweighted & weighted GPA calculator.",
+  description: "What preliminary GPA means, how cumulative and weighted GPA differ, and how colleges read 6th and 7th semester transcripts. Includes a free calculator.",
   published: "2026-09-14",
   updated: "2026-12-17",
   quickAnswer: {
@@ -191,9 +227,31 @@ When submitting an application, use the institution's stated reporting instructi
 };
 
 export const privacyArticle: ArticleContent = {
-  title: "Local PDF Processing and Cloud Uploads: How to Check the Privacy Boundary",
-  description: "Understand what stays on your device, what website requests still reveal, and why local processing is useful without claiming automatic security certification.",
+  title: "Local PDF Tools vs Cloud Uploads: Check Where Files Go",
+  description: "Does a PDF site upload your file? Learn what stays on your device, how to check it yourself in the Network tab, and what local tools cannot protect.",
   published: "2026-09-12",
+  updated: "2026-12-24",
+  quickAnswer: {
+    question: "How can I tell if a PDF tool uploads my file?",
+    answer: "Open your browser’s developer tools, choose the Network tab and process a test PDF. If a request sends data about the size of your file, the tool uploads it. If you only see the site loading its own code, the work is happening on your device.",
+  },
+  comparison: {
+    heading: "Local PDF tools and upload-based converters compared",
+    headers: ["Question", "Local browser tool", "Upload-based converter"],
+    rows: [
+      ["Where is the file processed?", "On your device", "On the provider’s server"],
+      ["Who can hold a copy?", "You, plus your own backups", "You and the provider, under its policy"],
+      ["Does it need the network?", "To load the tool’s code", "To send and return your file"],
+      ["What limits the file size?", "Your device’s memory", "The provider’s plan"],
+      ["What should you still check?", "Browser extensions, shared computers", "Retention, deletion and subcontractors"],
+    ],
+  },
+  related: [
+    { href: "/pdf/redact", label: "Remove private details from a PDF on your device" },
+    { href: "/pdf/sign", label: "Sign a contract without uploading it" },
+    { href: "/pdf/protect", label: "Add a password to a PDF locally" },
+    { href: "/blog/redact-pdf-black-box-not-enough", label: "Why a black box does not hide text in a PDF" },
+  ],
   tool: { href: "/pdf/merge", label: "Try the local PDF merger" },
   sections: [
     { heading: "Ask where the document bytes go", content: `The useful privacy question for a PDF tool is concrete: does it send the selected document to another system for processing? An upload-based converter receives file contents at a server. A local converter reads the file into the browser and performs its document operations on the device. Both can have legitimate uses, but they create different data-handling obligations and exposures.
@@ -245,30 +303,30 @@ If you need a cloud-only capability, decide whether the document is appropriate 
 
 export const signatureArticle: ArticleContent = {
   title: "Resize Signature & Photo to 100KB, 80KB or 50KB (Exam Portals)",
-  description: "Resize or increase signature and passport photos to exact 100KB, 80KB, 50KB, or 20KB portal ranges. Whiten paper shadows locally without blurring text or changing dimensions.",
+  description: "Resize a signature or passport photo to fit 100KB, 80KB, 50KB or 20KB portal limits. Clear paper shadows and keep the pixel size the form asks for.",
   published: "2026-11-13",
-  updated: "2026-12-17",
+  updated: "2026-12-24",
   quickAnswer: {
     question: "How do I resize a signature to maximum 100KB or 50KB for online portals?",
-    answer: "Photograph your signature on clean white paper in daylight, crop it to the portal's required pixel aspect ratio (such as 300×100 px or 3.5×1.5 cm), apply background whitening to eliminate camera shadows, and compress using an adaptive binary search JPEG loop to strictly meet the 100KB or 50KB cap without blurring ink lines.",
+    answer: "Photograph your signature on white paper in daylight and crop it to the shape the portal asks for, such as 300×100 pixels. Whiten the background, set the maximum to 100KB or 50KB and compress. The tool keeps the pixel size and picks the best quality that fits.",
     note: "Never shrink pixel dimensions below portal minimums just to reduce file size, as automated validators reject altered aspect ratios.",
   },
   tool: { href: "/image/portal-resizer", label: "Open the 100KB/50KB Signature & Photo Resizer" },
   comparison: {
     heading: "Government & Exam Portal Photo / Signature Size Standards",
-    intro: "Different application portals enforce strict, independent rules for pixel dimensions, aspect ratios, and file size in kilobytes. Failing any single parameter causes an immediate upload error.",
+    intro: "Portals check the file type, pixel size and KB separately, so an image can pass one rule and fail another.",
     headers: ["Portal / Exam Category", "Photo KB Cap", "Signature KB Cap", "Required Dimension Standard"],
     rows: [
-      ["U.S. Visa & Passport Portals", "≤ 240 KB", "N/A (DS-160 upload)", "600×600 to 1200×1200 px (1:1 Square)"],
-      ["UPSC & SSC Central Portals", "20 KB – 50 KB", "10 KB – 20 KB", "Photo: 3.5×4.5 cm (300 DPI); Sign: 4.0×2.0 cm"],
-      ["State Public Service & Police", "≤ 100 KB", "≤ 50 KB / 100 KB", "Photo: 350×450 px; Sign: 300×100 px"],
-      ["Banking (IBPS, SBI) Portals", "20 KB – 50 KB", "10 KB – 20 KB", "Photo: 200×230 px; Sign: 140×60 px"],
-      ["University & Common App", "≤ 2 MB / 500 KB", "≤ 100 KB", "Standard portrait ratio / clear contrast signature"],
+      ["U.S. visa (DS-160)", "Up to 240 KB", "Not requested as an image", "600×600 to 1200×1200 px, square"],
+      ["GATE 2027", "Up to 600 KB", "Up to 300 KB", "Photo: 200×260 to 530×690 px; Sign: 250×80 to 580×180 px"],
+      ["SSC CGL 2026", "Live photo in the form", "10 KB – 20 KB", "Signature size is given in cm in the notice"],
+      ["IBPS 2026", "20 KB – 50 KB", "10 KB – 20 KB", "Photo: 200×230 px; Sign: 140×60 px (preferred)"],
     ],
-    note: "Always check the specific notification PDF for your examination or portal, as dimensional rules are strictly enforced by automated image validators.",
+    note: "U.S. visa and GATE values were checked against official documents; SSC and IBPS values come from published summaries of the 2026 notices. Your current notification always wins.",
   },
   related: [
     { href: "/image/portal-resizer", label: "Resize photos & signatures under 20KB, 50KB, or 100KB" },
+    { href: "/blog/increase-signature-photo-size-kb", label: "File too small? Increase the KB without padding" },
     { href: "/pdf/compress", label: "Compress application PDF packets to 200KB or 100KB" },
     { href: "/pdf/college-application-binder", label: "Bundle transcripts, recommendation letters & essays into one PDF" },
   ],
@@ -279,7 +337,7 @@ export const signatureArticle: ArticleContent = {
 
 Passing two rules while failing the third results in an immediate rejection error. For example, a crisp signature photograph taken on a modern smartphone often has 4000×3000 pixels and a file size of 3.8 megabytes—far exceeding typical 20 KB, 50 KB, or 100 KB portal limits. Conversely, if a candidate forcefully downsizes an image in basic paint software, the pixel dimensions may shrink to 80×30, which triggers an automated 'Image resolution too low' or 'Unacceptable aspect ratio' error.
 
-To guarantee acceptance, you must satisfy all three criteria simultaneously: maintain the official pixel dimensions, whiten the paper background so the file compresses efficiently, and use an adaptive compression loop that optimizes the JPEG quantization tables rather than degrading the image geometry.`
+To pass these checks, meet all three rules at once: maintain the official pixel dimensions, whiten the paper background so the file compresses efficiently, and use an adaptive compression loop that optimizes the JPEG quantization tables rather than degrading the image geometry.`
     },
     {
       heading: "How smartphone camera shadows ruin signature compression",
@@ -299,7 +357,7 @@ Within nine iterations, the algorithm narrows the quality setting to within 0.1%
     },
     {
       heading: "Step-by-step instructions: from paper signature to verified upload",
-      content: `Follow this 5-step procedure to create a guaranteed-accepted portal signature:
+      content: `Follow this 5-step procedure to prepare a portal signature:
 
 1. Sign with black or dark blue ink on clean, unruled white paper. Avoid textured or colored paper.
 2. Photograph the signature from directly above under good daylight, ensuring your hand does not cast a sharp shadow across the writing.

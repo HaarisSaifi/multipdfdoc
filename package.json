@@ -36,8 +36,9 @@
     "copy:pdfjs": "node scripts/copy-pdfjs-assets.mjs",
     "test": "node scripts/test-production.cjs && node scratch/test-core-invariants.js",
     "test:browser": "node scripts/test-browser.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
     "postbuild": "node scripts/prepare-static.mjs",
-    "package:hostinger": "node scripts/package-hostinger.mjs"
+    "package:hostinger": "node scripts/audit-seo.mjs && node scripts/package-hostinger.mjs"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

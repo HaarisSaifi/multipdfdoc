@@ -40,7 +40,7 @@ export default function HomePage() {
         </h1>
 
         <p className="text-slate-600 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
-          Merge, split, compress, invoice, record expenses, and calculate directly on your device. Core tools execute locally in JavaScript &amp; WebAssembly at <strong className="text-slate-800">multipdfdoc.com</strong>.
+          Sign, redact, merge, split, compress, invoice and calculate directly on your device. Core tools execute locally in JavaScript &amp; WebAssembly at <strong className="text-slate-800">multipdfdoc.com</strong>.
         </p>
 
         <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-4">
@@ -88,9 +88,21 @@ export default function HomePage() {
             <h2 className="font-display text-xl sm:text-2xl font-bold text-slate-900">Step-by-step document &amp; portal guides</h2>
             <p className="text-sm text-slate-600 mt-1">Verify exact file limits, worked calculations, and safe test files before submitting any document.</p>
           </div>
-          <a href="/blog" className="text-sm font-semibold text-violet-700 underline whitespace-nowrap">Browse all 8 practical guides →</a>
+          <a href="/blog" className="text-sm font-semibold text-violet-700 underline whitespace-nowrap">Browse all 15 practical guides →</a>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+          <a href="/blog/redact-pdf-black-box-not-enough" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Redact a PDF So Text Can’t Be Copied Back</span>
+            <span className="text-xs text-slate-600 block">Test a black box in ten seconds, then remove the words for good.</span>
+          </a>
+          <a href="/blog/sign-w9-pdf-irs-electronic-signature-rules" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Sign a W-9 Electronically Under the New IRS Rules</span>
+            <span className="text-xs text-slate-600 block">What clients can accept since December 2026.</span>
+          </a>
+          <a href="/blog/freelance-hourly-rate-1099-tax" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
+            <span className="font-bold text-slate-900 block">Set a Freelance Hourly Rate That Covers 1099 Tax</span>
+            <span className="text-xs text-slate-600 block">Worked $60,000 example with 2027 figures.</span>
+          </a>
           <a href="/blog/signature-photo-resize-100kb-50kb-exam-portals" className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-violet-300 hover:bg-violet-50/40 transition block space-y-1">
             <span className="font-bold text-slate-900 block">Resize Signature &amp; Photo to 100KB, 80KB or 50KB</span>
             <span className="text-xs text-slate-600 block">Clear camera shadows and lock exam portal KB &amp; pixel rules.</span>

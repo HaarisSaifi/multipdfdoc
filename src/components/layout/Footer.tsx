@@ -61,6 +61,21 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href="/pdf/sign" className="hover:text-violet-600 transition-colors">
+                  Sign PDF Without Uploading
+                </a>
+              </li>
+              <li>
+                <a href="/pdf/redact" className="hover:text-violet-600 transition-colors">
+                  Redact PDF Permanently
+                </a>
+              </li>
+              <li>
+                <a href="/calc/freelance-tax" className="hover:text-violet-600 transition-colors">
+                  Freelance Rate &amp; 1099 Tax
+                </a>
+              </li>
+              <li>
                 <a href="/invoice" className="hover:text-violet-600 transition-colors font-medium text-violet-700">
                   Free PDF Invoice Generator
                 </a>
@@ -148,6 +163,41 @@ export function Footer() {
               <li>
                 <a href="/blog/extract-text-mixed-scanned-pdf" className="hover:text-violet-600 transition-colors line-clamp-1">
                   Extract Text from Mixed PDFs
+                </a>
+              </li>
+              <li>
+                <a href="/blog/redact-pdf-black-box-not-enough" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Redact a PDF Properly
+                </a>
+              </li>
+              <li>
+                <a href="/blog/redact-bank-statement-rental-application" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Redact a Bank Statement
+                </a>
+              </li>
+              <li>
+                <a href="/blog/sign-pdf-without-uploading" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Sign a PDF Privately
+                </a>
+              </li>
+              <li>
+                <a href="/blog/sign-w9-pdf-irs-electronic-signature-rules" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Sign a W-9 Electronically
+                </a>
+              </li>
+              <li>
+                <a href="/blog/freelance-hourly-rate-1099-tax" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Set a Freelance Hourly Rate
+                </a>
+              </li>
+              <li>
+                <a href="/blog/increase-signature-photo-size-kb" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Increase Photo or Signature KB
+                </a>
+              </li>
+              <li>
+                <a href="/blog/invoice-discount-before-or-after-tax" className="hover:text-violet-600 transition-colors line-clamp-1">
+                  Invoice Discount and Tax Order
                 </a>
               </li>
             </ul>

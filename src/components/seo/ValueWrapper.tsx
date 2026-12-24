@@ -233,7 +233,7 @@ export function ValueWrapper({
           <h3 className="font-display font-bold text-sm sm:text-base text-slate-900 mb-4">
             {tableTitle || "Standard Technical Specifications"}
           </h3>
-          <div className="overflow-x-auto">
+          <div tabIndex={0} role="region" aria-label={tableTitle || "Reference table"} className="overflow-x-auto">
             <table className="w-full text-left text-xs sm:text-sm">
               <thead className="border-b border-slate-200 bg-slate-50 text-slate-600 uppercase text-[10px] tracking-wider font-mono">
                 <tr>

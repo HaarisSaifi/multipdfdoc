@@ -327,7 +327,7 @@ export default function AuthorProfilePage() {
                 </span>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                100% private in-browser document suite featuring 15 client-side utilities (AES-256 encryption, QPDF compression, local OCR, invoice generation) running zero server uploads.
+                100% private in-browser document suite featuring 20 client-side utilities (AES-256 encryption, QPDF compression, local OCR, invoice generation) running zero server uploads.
               </p>
             </div>
             <div className="pt-2 border-t border-slate-100">

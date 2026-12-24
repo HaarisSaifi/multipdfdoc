@@ -7,7 +7,7 @@ const title = "College Application PDF Binder — Combine Documents Under 2MB";
 const description = "Combine a resume, essays, certificates and scans into one application PDF with a contents page and a live 1.9MB / 2MB upload-limit gauge. Runs in your browser.";
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: title },
   description,
   alternates: { canonical: "https://multipdfdoc.com/pdf/college-application-binder" },
   openGraph: { title: `${title} | MultiPDF Doc`, description, url: "https://multipdfdoc.com/pdf/college-application-binder" },

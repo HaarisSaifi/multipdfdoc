@@ -1,10 +1,26 @@
 import type { ArticleContent } from "@/components/seo/ArticleGuide";
 
 export const numberingGuide: ArticleContent = {
-  title: "Add PDF Page Numbers Starting on Page 3: Skip the Cover and Contents",
-  description: "Set Start on Page to 3 and Start Number to 1 to leave a cover and contents page unstamped. Try the five-page public example before numbering your own report.",
+  title: "Add PDF Page Numbers Starting on Page 3 (Skip the Cover)",
+  description: "Leave the cover and contents page blank and print 1 on page 3. Two settings do it. Try the free five-page practice PDF before you number your own.",
   published: "2026-10-11",
-  updated: "2026-10-11",
+  updated: "2026-12-24",
+  quickAnswer: {
+    question: "How do I add page numbers to a PDF and skip the cover?",
+    answer: "Open the page number tool, set Start on Page to the first page that should show a number, and set Start Number to 1. For a cover plus a contents page, start on page 3. Create the new PDF, then check that the first two pages have no number.",
+  },
+  comparison: {
+    heading: "Which settings skip the pages you want?",
+    headers: ["Your document", "Start on Page", "Start Number", "What readers see"],
+    rows: [
+      ["Number every page", "1", "1", "1, 2, 3, 4, 5"],
+      ["Skip the cover", "2", "1", "Blank, 1, 2, 3, 4"],
+      ["Skip the cover and contents", "3", "1", "Blank, blank, 1, 2, 3"],
+      ["Skip the cover, but count it", "2", "2", "Blank, 2, 3, 4, 5"],
+      ["Continue from an earlier file of 9 pages", "1", "10", "10, 11, 12, 13, 14"],
+    ],
+    note: "Examples use a five-page PDF. Page X of Y totals follow the numbered pages.",
+  },
   tool: { href: "/pdf/page-numbers", label: "Add PDF page numbers" },
   resources: [{ href: "/samples/five-page-numbering-demo.pdf", label: "Download the five-page numbering practice PDF" }],
   related: [
@@ -33,10 +49,24 @@ export const numberingGuide: ArticleContent = {
 };
 
 export const mixedOcrGuide: ArticleContent = {
-  title: "Extract Text from a Mixed PDF: Digital Pages, Scans and Missing OCR",
-  description: "Use native extraction first, then enable OCR every PDF page when a readable heading hides image text below it. Try the public mixed-page example and compare the transcript.",
+  title: "Extract Text from a Mixed PDF with Digital and Scanned Pages",
+  description: "Copied text is missing parts of your PDF? Some pages are scans. Extract digital text first, then run OCR on every page. Includes a free practice file.",
   published: "2026-10-11",
-  updated: "2026-10-11",
+  updated: "2026-12-24",
+  quickAnswer: {
+    question: "Why is some text missing when I copy from a PDF?",
+    answer: "Part of the page is probably a picture. Normal copying only reads digital text, so scanned paragraphs, stamps and photos are skipped. Turn on OCR for every page to read the images too, then compare names, dates and amounts with the original, because OCR can make mistakes.",
+  },
+  comparison: {
+    heading: "Digital, scanned or mixed: which mode to use",
+    headers: ["What happens when you select text", "Page type", "Use", "Check afterwards"],
+    rows: [
+      ["Every sentence can be selected", "Digital", "Normal extraction", "Reading order in columns"],
+      ["Nothing can be selected", "Scanned", "OCR", "Names, numbers and dates"],
+      ["Only the heading can be selected", "Mixed", "OCR on every page", "Text that appears twice"],
+      ["Text pastes as odd symbols", "Digital with a broken font map", "OCR on every page", "Accents and punctuation"],
+    ],
+  },
   tool: { href: "/pdf/to-text", label: "Extract PDF text locally" },
   resources: [
     { href: "/samples/mixed-text-and-scan-demo.pdf", label: "Download the mixed digital-and-image PDF" },
@@ -69,10 +99,26 @@ export const mixedOcrGuide: ArticleContent = {
 };
 
 export const selectableCompressionGuide: ArticleContent = {
-  title: "Compress a PDF and Keep Text Selectable: Lossless vs Raster Output",
-  description: "Try lossless compression first when searchable text matters. Raster compression creates page images, so verify selection, links and readability before accepting a smaller file.",
+  title: "Compress a PDF and Keep Text Selectable (Lossless vs Raster)",
+  description: "Make a PDF smaller without turning its text into a picture. See when lossless compression is enough, what raster mode removes and how to test the result.",
   published: "2026-10-11",
-  updated: "2026-10-11",
+  updated: "2026-12-24",
+  quickAnswer: {
+    question: "How do I compress a PDF and keep the text selectable?",
+    answer: "Use lossless mode. It tidies the file’s internal structure and leaves the text as text. Avoid modes that promise an exact size, because they often turn pages into images. After compressing, open the new file and select a sentence to confirm the text is still there.",
+  },
+  comparison: {
+    heading: "Lossless and raster compression compared",
+    headers: ["Feature", "Lossless mode", "Raster (image) mode"],
+    rows: [
+      ["Selectable, searchable text", "Kept", "Lost"],
+      ["Links and form fields", "Usually kept", "Lost"],
+      ["Typical size reduction", "Small to moderate", "Large"],
+      ["Can hit an exact KB target", "Not reliably", "Often"],
+      ["Best for", "Contracts, reports, e-books", "Scans with a strict upload limit"],
+    ],
+    note: "Results depend on what is inside the PDF. Compare the new file with the original before you delete anything.",
+  },
   tool: { href: "/pdf/compress", label: "Compress a PDF locally" },
   resources: [
     { href: "/samples/five-page-numbering-demo.pdf", label: "Download a digital-text PDF for selection checks" },

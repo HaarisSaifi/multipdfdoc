@@ -22,7 +22,8 @@ export interface ArticleContent {
 
 export function articleMetadata(article: ArticleContent, slug: string): Metadata {
   const url = `https://multipdfdoc.com/blog/${slug}`;
-  return { title: article.title, description: article.description, alternates: { canonical: url }, openGraph: { type: "article", title: article.title, description: article.description, url, publishedTime: article.published, modifiedTime: article.updated || "2026-10-07", images: ["/og-image.png"] }, twitter: { card: "summary_large_image", title: article.title, description: article.description, images: ["/og-image.png"] } };
+  // Absolute: the site suffix would push guide titles past the length Google shows.
+  return { title: { absolute: article.title }, description: article.description, alternates: { canonical: url }, openGraph: { type: "article", title: article.title, description: article.description, url, publishedTime: article.published, modifiedTime: article.updated || "2026-10-07", images: ["/og-image.png"] }, twitter: { card: "summary_large_image", title: article.title, description: article.description, images: ["/og-image.png"] } };
 }
 
 export function ArticleGuide({ article, slug }: { article: ArticleContent; slug: string }) {
@@ -40,7 +41,7 @@ export function ArticleGuide({ article, slug }: { article: ArticleContent; slug:
           {article.quickAnswer ? (
             <section id="quick-answer" aria-labelledby="quick-answer-heading" className="bubble-card relative overflow-hidden p-5 sm:p-6 bg-gradient-to-br from-violet-50/90 via-white to-emerald-50/70 border border-violet-100">
               <span aria-hidden="true" className="absolute left-0 top-0 h-full w-1.5 bg-gradient-to-b from-violet-500 to-emerald-500" />
-              <p className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-violet-200 text-violet-700 text-[11px] font-bold uppercase tracking-wider whitespace-nowrap shadow-sm">Quick definition</p>
+              <p className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-violet-200 text-violet-700 text-[11px] font-bold uppercase tracking-wider whitespace-nowrap shadow-sm">Quick answer</p>
               <h2 id="quick-answer-heading" className="mt-3 font-display text-lg sm:text-xl font-bold text-slate-900">{article.quickAnswer.question}</h2>
               <p className="quick-answer-text mt-2 text-base sm:text-lg text-slate-700 leading-relaxed">{article.quickAnswer.answer}</p>
               {article.quickAnswer.note ? <p className="mt-3 text-xs text-slate-500">{article.quickAnswer.note}</p> : null}
@@ -61,7 +62,7 @@ export function ArticleGuide({ article, slug }: { article: ArticleContent; slug:
             <div className="text-xs">
               <p className="font-bold text-slate-900">
                 Written &amp; Maintained by{" "}
-                <a href="/author/haaris-saifi" className="text-violet-700 hover:underline">
+                <a href="/author/haaris-saifi" className="text-violet-700 underline">
                   Haaris Saifi
                 </a>
               </p>
@@ -87,7 +88,7 @@ export function ArticleGuide({ article, slug }: { article: ArticleContent; slug:
           <section id="comparison" aria-labelledby="comparison-heading" className="bubble-card p-6 sm:p-8 my-8 border border-slate-200/90 scroll-mt-28">
             <h2 id="comparison-heading" className="font-display text-xl sm:text-2xl font-bold text-slate-900">{article.comparison.heading}</h2>
             {article.comparison.intro ? <p className="mt-2 text-sm text-slate-600 leading-relaxed">{article.comparison.intro}</p> : null}
-            <div className="mt-5 overflow-x-auto rounded-2xl border border-slate-200">
+            <div tabIndex={0} role="region" aria-label="Comparison table" className="mt-5 overflow-x-auto rounded-2xl border border-slate-200">
               <table className="w-full min-w-[560px] text-left text-xs sm:text-sm">
                 <thead className="bg-slate-50 text-slate-700">
                   <tr>{article.comparison.headers.map((h) => <th key={h} scope="col" className="py-3 px-4 font-bold whitespace-nowrap">{h}</th>)}</tr>

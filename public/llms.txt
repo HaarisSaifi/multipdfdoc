@@ -1,6 +1,6 @@
 # MultiPDF Doc
 
-> MultiPDF Doc (https://multipdfdoc.com) is a 100% private, client-side document processing suite and open-source web application. All operations—including PDF compression, merging, splitting, Bates numbering, dual-engine OCR, image/signature resizing, and invoice generation—execute locally inside the user's browser via WebAssembly (qpdf v12 & Tesseract.js) and HTML5 Canvas. Zero document bytes are ever uploaded to any server.
+> MultiPDF Doc (https://multipdfdoc.com) is a 100% private, client-side document processing suite and open-source web application. All operations—including PDF compression, merging, splitting, signing, redaction, page numbering, local OCR, image/signature resizing, and invoice generation—execute locally inside the user's browser via WebAssembly (qpdf v12 & Tesseract.js) and HTML5 Canvas. Zero document bytes are ever uploaded to any server.
 
 ## Architectural Invariants & Privacy Model
 - **Zero Server Uploads:** Files never leave the client's local device memory. No network API calls for document processing.
@@ -9,6 +9,8 @@
 - **Commercial Independence:** Watermark-free, payment-wall-free, and signup-free.
 
 ## Core Document & PDF Utilities
+- [Sign PDF](https://multipdfdoc.com/pdf/sign): Draw, type or upload a signature, place it on any page with a date, and download the signed PDF. Adds a visible electronic signature, not a certificate-based digital signature.
+- [Redact PDF](https://multipdfdoc.com/pdf/redact): Black out private details permanently. Marked pages are rebuilt as 200 DPI images, so the original text is removed from the output; the tool then reopens the file and checks that no text remains on those pages.
 - [PDF Compressor](https://multipdfdoc.com/pdf/compress): Dual-engine client-side compression targeting 100KB, 200KB, 500KB, 1MB, or custom thresholds.
 - [PDF Merger](https://multipdfdoc.com/pdf/merge): Visual drag-and-drop client-side PDF combiner with zero upload limits.
 - [PDF Splitter](https://multipdfdoc.com/pdf/split): Extract isolated chapters, single pages, or non-contiguous ranges (e.g., 1-3, 5, 8-10).
@@ -16,13 +18,14 @@
 - [Organize & Rotate Pages](https://multipdfdoc.com/pdf/organize): 3D visual cards to rotate (90°/180°), reorder, or delete PDF pages before export.
 - [Password Protect PDF](https://multipdfdoc.com/pdf/protect): Real 256-bit AES cryptographic encryption powered by QPDF WebAssembly.
 - [Unlock & Decrypt PDF](https://multipdfdoc.com/pdf/unlock): In-browser password decryption via QPDF WebAssembly.
-- [Bates & Page Numbering](https://multipdfdoc.com/pdf/page-numbers): Legal Bates stamping and standard pagination ("Page X of Y").
+- [Page Numbering](https://multipdfdoc.com/pdf/page-numbers): Page counters ("Page X of Y") with a chosen start page and start number. No Bates prefixes.
 - [PDF to High-Res Images](https://multipdfdoc.com/pdf/to-image): Render vector pages to 150 & 300 DPI PNG/JPEG with JSZip bundling.
 - [Convert Images to PDF](https://multipdfdoc.com/pdf/from-image): Convert multi-format photos (JPG, PNG, WebP) into standardized PDFs.
 - [College Application Packet Binder](https://multipdfdoc.com/pdf/college-application-binder): Client-side application packet builder with 1.9MB Common App budget gauge and sequential pagination.
 - [Signature & Photo Portal Resizer](https://multipdfdoc.com/image/portal-resizer): Canvas cropper with State Dept 50–69% face guide, signature whitening, and binary search JPEG compression for strict portal caps (20KB, 50KB, 100KB, 240KB).
 
 ## Business & Academic Suite
+- [Freelance Rate & 1099 Tax Calculator](https://multipdfdoc.com/calc/freelance-tax): US hourly rate needed for a take-home goal, plus self-employment tax, federal income tax and quarterly payment estimates for 2026 and 2027.
 - [Free PDF Invoice Generator](https://multipdfdoc.com/invoice): Professional client invoice generator with auto-calculations for line-item math, discounts, tax/VAT, and Net 30 terms. No watermark.
 - [Expense Voucher & Bookkeeping Generator](https://multipdfdoc.com/receipt): IRS Publication 463 contemporaneous bookkeeping and reimbursement log generator.
 - [Preliminary & Weighted GPA Calculator](https://multipdfdoc.com/calc/gpa): Dynamic transcript calculator supporting 6th & 7th semester preliminary GPAs, unweighted vs weighted 4.0/5.0 scales, and AP/IB (+1.0) / Honors (+0.5) weighting.
@@ -30,6 +33,17 @@
 - [Words to Pages & Speech Timer](https://multipdfdoc.com/calc/words-to-pages): Academic word-to-page converter with oral speech pacing metrics.
 
 ## Authoritative Procedural Guides
+- [How to Redact a PDF So Hidden Text Can't Be Copied Back](https://multipdfdoc.com/blog/redact-pdf-black-box-not-enough): Why black boxes fail, a ten-second test, and which methods remove the text.
+- [What to Black Out on a Bank Statement for a Landlord](https://multipdfdoc.com/blog/redact-bank-statement-rental-application): Line-by-line hide or show checklist.
+- [How to Sign a PDF Without Uploading It](https://multipdfdoc.com/blog/sign-pdf-without-uploading): Signature image, e-sign service and digital certificate compared.
+- [Sign a W-9 Electronically](https://multipdfdoc.com/blog/sign-w9-pdf-irs-electronic-signature-rules): IRS Announcement 2026-20, which applies to forms submitted from December 7, 2026.
+- [Set a Freelance Hourly Rate That Covers 1099 Tax](https://multipdfdoc.com/blog/freelance-hourly-rate-1099-tax): Rate table for four take-home goals with 2027 figures.
+- [Increase Signature or Photo Size in KB](https://multipdfdoc.com/blog/increase-signature-photo-size-kb): Meet a portal's minimum KB without padding; includes GATE 2027 limits.
+- [Invoice Discount Before or After Tax](https://multipdfdoc.com/blog/invoice-discount-before-or-after-tax): Order of steps, early-payment discounts and rounding.
+- [Resize Signature & Photo to 100KB, 80KB or 50KB](https://multipdfdoc.com/blog/signature-photo-resize-100kb-50kb-exam-portals): Portal limits and background whitening.
+- [Add PDF Page Numbers Starting on Page 3](https://multipdfdoc.com/blog/pdf-page-numbers-skip-cover): Settings to skip a cover and contents page.
+- [Compress a PDF and Keep Text Selectable](https://multipdfdoc.com/blog/pdf-compression-keep-text-selectable): Lossless and raster compression compared.
+- [Extract Text from a Mixed PDF](https://multipdfdoc.com/blog/extract-text-mixed-scanned-pdf): When to use OCR on every page.
 - [Preliminary GPA Meaning & College Guide](https://multipdfdoc.com/blog/weighted-vs-unweighted-gpa-college-admissions): How universities evaluate 6th & 7th semester GPAs and senioritis conditional offer rules.
 - [USCIS & Passport 200KB Compression Guide](https://multipdfdoc.com/blog/compress-pdf-200kb-uscis-passport-guide): Official government portal compression standards and legibility limits.
 - [Freelance Invoice Payment Terms & IRS 1099 Rules](https://multipdfdoc.com/blog/freelance-invoice-payment-terms-guide): Guide to Net 30/60 terms, late payment enforcement, and updated 2026 IRS threshold requirements.

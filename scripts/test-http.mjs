@@ -16,7 +16,7 @@ for(const url of urls){
  const ids=new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]));
  for(const m of html.matchAll(/href="#(guide-section-[^"]+)"/g))if(!ids.has(m[1]))throw Error('Broken guide anchor '+url+'#'+m[1]);
  const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(m=>JSON.parse(m[1]));
- for(const schema of schemas){if(schema['@type']==='Article'&&(schema.dateModified<schema.datePublished||schema.dateModified>'2026-10-11'))throw Error('Invalid editorial dates '+url);}
+ for(const schema of schemas){if(schema['@type']==='Article'&&(schema.dateModified<schema.datePublished||schema.dateModified>new Date().toISOString().slice(0,10)))throw Error('Invalid editorial dates '+url);}
  for(const m of html.matchAll(/href="([^"#]+)"/g)){const href=m[1].replaceAll('&amp;','&');if(href.startsWith('/')&&!href.startsWith('//'))links.add(new URL(href,origin).pathname);}
  pages.push({url,status:res.status,bytes:Buffer.byteLength(html),canonical});
 }

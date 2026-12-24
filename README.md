@@ -37,7 +37,7 @@ Your files never leave your device, no network bandwidth is wasted on server upl
 
 ## 🚀 Live Tool Directory & Direct Links
 
-Explore all 17 free, watermark-free utilities directly on **[multipdfdoc.com](https://multipdfdoc.com)**:
+Explore all 20 free, watermark-free utilities directly on **[multipdfdoc.com](https://multipdfdoc.com)**:
 
 ### 📄 1. Core PDF Processing Utilities (100% Client-Side)
 * **[Compress PDF to Target Size](https://multipdfdoc.com/pdf/compress):** Dual-engine compression combining lossless structural QPDF WebAssembly optimization with an adaptive canvas raster loop to strictly meet target thresholds (**100KB, 200KB, 500KB, 1MB, or Custom**).
@@ -46,6 +46,9 @@ Explore all 17 free, watermark-free utilities directly on **[multipdfdoc.com](ht
 * **[College Application Packet Binder](https://multipdfdoc.com/pdf/college-application-binder):** Merge high school transcripts, recommendation letters, personal statements, and essays into an ordered PDF packet with sequential "Page X of Y" pagination, live size budget gauges (1.9MB Common App preset, 2MB, 5MB), and optional table of contents.
 * **[Convert PDF to High-Res Images](https://multipdfdoc.com/pdf/to-image):** Render vector PDF pages into crisp **150 DPI & 300 DPI PNG/JPEG** images via Mozilla PDF.js, with one-click JSZip multi-image download.
 * **[Convert Images to PDF](https://multipdfdoc.com/pdf/from-image):** Transform JPG, PNG, and WebP photos or phone scans into standardized multi-page PDF documents.
+* **[Sign PDF](https://multipdfdoc.com/pdf/sign):** Draw, type or upload a signature and place it on any page with a date. Adds a visible e-signature, not a certificate.
+* **[Redact PDF](https://multipdfdoc.com/pdf/redact):** Rebuilds marked pages as images with solid black areas, then checks that no text is left on them.
+* **[Freelance Rate & 1099 Tax Calculator](https://multipdfdoc.com/calc/freelance-tax):** US self-employment tax, quarterly payments and hourly rate for 2026 and 2027.
 * **[USCIS & Passport Photo Portal Resizer](https://multipdfdoc.com/image/portal-resizer):** Client-side canvas photo cropping with official US State Department face proportion guides (50%–69% head height oval & eye level band), signature whitening, and binary search JPEG compression for strict portal file size limits (20KB, 50KB, 100KB, 240KB).
 * **[Organize, Rotate & Delete Pages](https://multipdfdoc.com/pdf/organize):** Visual 3D page cards to rotate pages 90°/180°, reorder page flow, and delete unwanted pages before export.
 * **[Password Protect PDF (256-bit AES)](https://multipdfdoc.com/pdf/protect):** Real cryptographic encryption powered by QPDF WebAssembly, setting standard user and owner passwords with 256-bit security keys.
